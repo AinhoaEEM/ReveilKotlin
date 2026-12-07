@@ -2,6 +2,7 @@ product: jvm/app
 
 dependencies:
   - $compose.desktop.currentOs
+  - ru.titovtima:MusicTheory-jvm:1.0
 
 settings:
   compose: enabled
