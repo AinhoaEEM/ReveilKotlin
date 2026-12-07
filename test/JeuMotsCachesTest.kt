@@ -2,27 +2,66 @@ import kotlin.random.Random
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
+import kotlin.test.assertFailsWith
 import kotlin.test.assertSame
 import kotlin.test.assertTrue
 
+val grillesMotsCaches = listOf(
+    GrilleMotsCaches(
+        listOf("SOLEILQR", "ACBDXFGH", "IHJKLMNO", "PAXLQRST", "UTVWUXYZ", "ABCDENGN", "HIJKLMEN", "OPQRSTUV"),
+        setOf("SOLEIL", "CHAT", "LUNE")
+    ),
+    GrilleMotsCaches(
+        listOf("POMMEABO", "CDEFGHII", "JKLLMNOS", "PQRXUVTE", "UVWXYNZA", "ABCDEFEU", "HIJKLMNO", "QRSTUVWX"),
+        setOf("POMME", "OISEAU", "LUNE")
+    )
+)
+
 class JeuMotsCachesTest {
     @Test
-    fun toutesLesGrillesSontJouables() {
-        assertTrue(grillesMotsCaches.size > 1)
-        for (grille in grillesMotsCaches) {
-            assertEquals(8, grille.lignes.size)
-            assertTrue(grille.lignes.all { it.length == 8 })
-            assertEquals(3, grille.mots.size)
-            var partie = PartieMotsCaches(grille)
-            for (mot in grille.mots) {
-                val selection = trouver(grille, mot)
-                assertTrue(selection != null, "$mot absent de $grille")
-                partie = partie.selectionner(selection.first, selection.second)
-                assertTrue(mot in partie.motsTrouves)
+    fun toutesLesCombinaisonsEtLeSecoursSontJouables() {
+        for (niveau in NiveauDifficulte.entries) for (theme in ThemeMotsCaches.entries) {
+            assertTrue(theme.vocabulaire.all { it.matches(Regex("[A-Z]+")) })
+            assertEquals(theme.vocabulaire.size, theme.vocabulaire.toSet().size)
+            for (graine in 0..9) for (essais in listOf(100, 0)) {
+                val initiale = nouvellePartieMotsCaches(niveau, theme, Random(graine), essais)
+                val grille = initiale.grille
+                assertEquals(niveau.taille, grille.lignes.size)
+                assertTrue(grille.lignes.all { it.length == niveau.taille && it.matches(Regex("[A-Z]+")) })
+                assertEquals(niveau.nombreMots, grille.mots.size)
+                assertTrue(grille.mots.all { it in theme.vocabulaire && it.length in 2..niveau.taille })
+                assertTrue(initiale.motsTrouves.isEmpty())
+                var partie = initiale
+                for ((index, mot) in grille.mots.withIndex()) {
+                    val selection = trouver(grille, mot)
+                    assertTrue(selection != null, "$mot absent de $grille")
+                    assertTrue(mot in PartieMotsCaches(grille).selectionner(selection.second, selection.first).motsTrouves)
+                    partie = partie.selectionner(selection.first, selection.second)
+                    assertTrue(mot in partie.motsTrouves)
+                    assertEquals(index == grille.mots.size - 1, partie.victoire)
+                }
             }
-            assertTrue(partie.victoire)
         }
-        assertTrue(nouvellePartieMotsCaches(Random(1)).motsTrouves.isEmpty())
+        assertTrue(nouvellePartieMotsCaches().motsTrouves.isEmpty())
+        assertEquals(
+            nouvellePartieMotsCaches(NiveauDifficulte.NORMAL, ThemeMotsCaches.ANIMAUX, Random(42)),
+            nouvellePartieMotsCaches(NiveauDifficulte.NORMAL, ThemeMotsCaches.ANIMAUX, Random(42))
+        )
+    }
+
+    @Test
+    fun validationDesGrillesEtLimitesVariables() {
+        assertFailsWith<IllegalArgumentException> { GrilleMotsCaches(emptyList(), setOf("A")) }
+        assertFailsWith<IllegalArgumentException> { GrilleMotsCaches(listOf("ABC", "DE"), setOf("A")) }
+        assertFailsWith<IllegalArgumentException> { GrilleMotsCaches(listOf("AB", "CD"), emptySet()) }
+        assertFailsWith<IllegalArgumentException> { GrilleMotsCaches(listOf("AB", "CD"), setOf("")) }
+        assertFailsWith<IllegalArgumentException> { GrilleMotsCaches(listOf("AB", "CD"), setOf("ABC")) }
+        assertFailsWith<IllegalArgumentException> { nouvellePartieMotsCaches(essaisParMot = -1) }
+        for (niveau in NiveauDifficulte.entries) {
+            val partie = nouvellePartieMotsCaches(niveau, ThemeMotsCaches.ANIMAUX, Random(1))
+            assertSame(partie, partie.selectionner(CaseGrille(niveau.taille, 0), CaseGrille(0, 0)))
+            assertSame(partie, partie.selectionner(CaseGrille(0, 0), CaseGrille(0, niveau.taille)))
+        }
     }
 
     @Test
@@ -74,7 +113,7 @@ class JeuMotsCachesTest {
     }
 
     private fun trouver(grille: GrilleMotsCaches, mot: String): Pair<CaseGrille, CaseGrille>? {
-        for (ligne in 0..7) for (colonne in 0..7) {
+        for (ligne in grille.lignes.indices) for (colonne in grille.lignes.indices) {
             for (dl in -1..1) for (dc in -1..1) {
                 if (dl == 0 && dc == 0) continue
                 val fin = CaseGrille(ligne + dl * (mot.length - 1), colonne + dc * (mot.length - 1))

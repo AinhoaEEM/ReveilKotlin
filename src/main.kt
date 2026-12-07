@@ -29,7 +29,9 @@ data class Alarme(
     val heure: String,
     val jours: String,
     val active: Boolean,
-    val sonnerie: String = ""
+    val sonnerie: String = "",
+    val niveau: NiveauDifficulte = NiveauDifficulte.NORMAL,
+    val theme: ThemeMotsCaches = ThemeMotsCaches.ANIMAUX
 )
 
 val Fond = Color(0xFF3D3B96)
@@ -52,7 +54,9 @@ class EtatReveil(
     private val horloge: () -> LocalDateTime = { LocalDateTime.now() },
     private val demarrerSon: (String) -> Unit = Sonnerie::demarrer,
     private val arreterSon: () -> Unit = Sonnerie::arreter,
-    private val creerPartie: () -> PartieMotsCaches = { nouvellePartieMotsCaches() }
+    private val creerPartie: (NiveauDifficulte, ThemeMotsCaches) -> PartieMotsCaches = { niveau, theme ->
+        nouvellePartieMotsCaches(niveau, theme)
+    }
 ) {
     var occurrence by mutableStateOf<OccurrenceAlarme?>(null)
         private set
@@ -94,7 +98,7 @@ class EtatReveil(
             arreterApercu()
         }
         for (alarme in declenchees) {
-            val nouvelle = OccurrenceAlarme(prochainId++, alarme, creerPartie())
+            val nouvelle = OccurrenceAlarme(prochainId++, alarme, creerPartie(alarme.niveau, alarme.theme))
             if (occurrence == null) {
                 occurrence = nouvelle
                 demarrerSon(alarme.sonnerie)
@@ -253,6 +257,7 @@ fun CarteAlarme(
                     fontSize = 12.sp,
                     color = Color.Gray
                 )
+                Text("${alarme.niveau.nom} • ${alarme.theme.nom}", fontSize = 12.sp, color = Color.Gray)
             }
 
             IconButton(onClick = onModifier) { Text("✏️", fontSize = 20.sp) }
@@ -276,6 +281,8 @@ fun DialogueAlarme(
     var heure by remember { mutableStateOf(alarmeDeDepart.heure) }
     var jours by remember { mutableStateOf(alarmeDeDepart.jours) }
     var sonnerie by remember { mutableStateOf(alarmeDeDepart.sonnerie) }
+    var niveau by remember { mutableStateOf(alarmeDeDepart.niveau) }
+    var theme by remember { mutableStateOf(alarmeDeDepart.theme) }
     var ecoute by remember { mutableStateOf(false) } // true = on écoute un aperçu
 
     // Les sonneries disponibles
@@ -291,7 +298,7 @@ fun DialogueAlarme(
         onDismissRequest = { fermer() },
         title = { Text("Alarme") },
         text = {
-            Column {
+            Column(Modifier.heightIn(max = 500.dp).verticalScroll(rememberScrollState())) {
                 OutlinedTextField(
                     value = heure,
                     onValueChange = { heure = it },
@@ -346,12 +353,34 @@ fun DialogueAlarme(
                 }) {
                     Text(if (ecoute) "⏹ Arrêter l'écoute" else "▶ Écouter")
                 }
+                Spacer(Modifier.height(12.dp))
+                Text("Difficulté", fontWeight = FontWeight.Bold)
+                for (choix in NiveauDifficulte.entries) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().clickable { niveau = choix },
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        RadioButton(selected = niveau == choix, onClick = { niveau = choix })
+                        Text("${choix.nom} (${choix.taille} × ${choix.taille}, ${choix.nombreMots} mots)")
+                    }
+                }
+                Spacer(Modifier.height(12.dp))
+                Text("Thème", fontWeight = FontWeight.Bold)
+                for (choix in ThemeMotsCaches.entries) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth().clickable { theme = choix },
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        RadioButton(selected = theme == choix, onClick = { theme = choix })
+                        Text(choix.nom)
+                    }
+                }
             }
         },
         confirmButton = {
             TextButton(onClick = {
                 arreterApercu()
-                onValider(alarmeDeDepart.copy(heure = heure, jours = jours, sonnerie = sonnerie))
+                onValider(alarmeDeDepart.copy(heure = heure, jours = jours, sonnerie = sonnerie, niveau = niveau, theme = theme))
             }) { Text("Valider") }
         },
         dismissButton = {

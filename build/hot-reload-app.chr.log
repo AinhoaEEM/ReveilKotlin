@@ -1,3 +1,1 @@
- | 11:22:12.102 | DevTools | Error | DevTools: Stderr | DevTools: Stderr | Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
- | 11:22:15.286 | DevTools | Error | RecompilerKt | Recompiler | No suitable 'RecompilerExtension' found
- | 11:23:57.040 | App      | Info  | OrchestrationKt | Thread-1 | Hot Reload Agent is shutting down
+ | 11:59:04.462 | DevTools | Error | RecompilerKt | Recompiler | No suitable 'RecompilerExtension' found

@@ -18,6 +18,7 @@ import kotlin.test.assertFalse
 import kotlin.test.assertNotEquals
 import kotlin.test.assertNotNull
 import kotlin.test.assertTrue
+import kotlin.random.Random
 
 class AlarmeJeuTest {
     private var maintenant = LocalDateTime.of(2026, 12, 7, 7, 0)
@@ -26,11 +27,82 @@ class AlarmeJeuTest {
         horloge = { maintenant },
         demarrerSon = { evenements.add("démarrer:$it") },
         arreterSon = { evenements.add("arrêter") },
-        creerPartie = { PartieMotsCaches(grillesMotsCaches.first()) }
+        creerPartie = { _, _ -> PartieMotsCaches(grillesMotsCaches.first()) }
     )
     private val premiere = Alarme("07:00", "Lun", true, "piano")
     private val deuxieme = Alarme("07:00", "Lun", true, "flûte")
     private val suivante = Alarme("07:01", "Lun", true, "bip")
+
+    @Test
+    fun reglagesParDefautEtConservationLorsDesModifications() {
+        val defaut = Alarme("08:00", "Lun", true)
+        assertEquals(NiveauDifficulte.NORMAL, defaut.niveau)
+        assertEquals(ThemeMotsCaches.ANIMAUX, defaut.theme)
+        val modifiee = defaut.copy(niveau = NiveauDifficulte.EXTREME, theme = ThemeMotsCaches.PAYS)
+        val autre = defaut.copy(niveau = NiveauDifficulte.FACILE, theme = ThemeMotsCaches.METIERS)
+        assertEquals(NiveauDifficulte.EXTREME, modifiee.copy(heure = "09:00", active = false).niveau)
+        assertEquals(ThemeMotsCaches.PAYS, modifiee.copy(sonnerie = "piano").theme)
+        assertEquals(NiveauDifficulte.FACILE, autre.niveau)
+        assertEquals(ThemeMotsCaches.METIERS, autre.theme)
+        assertEquals(NiveauDifficulte.NORMAL, defaut.niveau)
+        assertEquals(ThemeMotsCaches.ANIMAUX, defaut.theme)
+    }
+
+    @Test
+    fun chaqueOccurrenceConserveSesReglagesEtSaPartieEnAttente() {
+        val choix = mutableListOf<Pair<NiveauDifficulte, ThemeMotsCaches>>()
+        val parties = mutableListOf<PartieMotsCaches>()
+        val reveil = EtatReveil(
+            horloge = { maintenant },
+            demarrerSon = { evenements.add("démarrer:$it") },
+            arreterSon = { evenements.add("arrêter") },
+            creerPartie = { niveau, theme ->
+                choix.add(niveau to theme)
+                nouvellePartieMotsCaches(niveau, theme, Random(choix.size), 0).also { parties.add(it) }
+            }
+        )
+        val a = premiere.copy(niveau = NiveauDifficulte.FACILE, theme = ThemeMotsCaches.METIERS)
+        val b = deuxieme.copy(niveau = NiveauDifficulte.EXTREME, theme = ThemeMotsCaches.PAYS)
+        val c = suivante.copy(niveau = NiveauDifficulte.DIFFICILE, theme = ThemeMotsCaches.FOOTBALLEURS)
+        val alarmes = mutableListOf(a, b, c)
+        reveil.verifierAlarmes(alarmes) {}
+        assertEquals(listOf(a.niveau to a.theme, b.niveau to b.theme), choix)
+        val premiereOccurrence = assertNotNull(reveil.occurrence)
+        assertTrue(premiereOccurrence.partie === parties[0])
+        alarmes[1] = b.copy(theme = ThemeMotsCaches.ANIMAUX)
+        maintenant = maintenant.plusMinutes(1)
+        reveil.verifierAlarmes(alarmes) {}
+        assertEquals(listOf(a.niveau to a.theme, b.niveau to b.theme, c.niveau to c.theme), choix)
+
+        fun terminer() {
+            val occurrence = assertNotNull(reveil.occurrence)
+            var partie = occurrence.partie
+            partie.grille.mots.forEachIndexed { ligne, mot ->
+                partie = partie.selectionner(CaseGrille(ligne, 0), CaseGrille(ligne, mot.length - 1))
+            }
+            assertTrue(partie.victoire)
+            reveil.modifierPartie(occurrence.id, partie)
+            reveil.validerVictoire(occurrence.id)
+        }
+
+        terminer()
+        val seconde = assertNotNull(reveil.occurrence)
+        assertEquals(b, seconde.alarme)
+        assertTrue(seconde.partie === parties[1])
+        assertEquals(12, seconde.partie.grille.lignes.size)
+        assertTrue(seconde.partie.grille.mots.all { it in ThemeMotsCaches.PAYS.vocabulaire })
+        reveil.validerVictoire(premiereOccurrence.id)
+        assertEquals(seconde, reveil.occurrence)
+        terminer()
+        val troisieme = assertNotNull(reveil.occurrence)
+        assertEquals(c, troisieme.alarme)
+        assertTrue(troisieme.partie === parties[2])
+        assertEquals(listOf("démarrer:piano"), evenements)
+        terminer()
+        assertTrue(reveil.fermetureAutorisee)
+        assertEquals(listOf("démarrer:piano", "arrêter"), evenements)
+        assertEquals(3, choix.size)
+    }
 
     @Test
     fun apercuProtegeEtFermetureInterditeJusquaLaVictoire() {

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="JUnit Jupiter" tests="9" skipped="0" failures="0" errors="0" time="0.626" hostname="Ainhoa-EEM" timestamp="2026-12-07T11:16:37">
+<testsuite name="JUnit Jupiter" tests="12" skipped="0" failures="0" errors="0" time="0.74" hostname="Ainhoa-EEM" timestamp="2026-12-07T11:58:01">
 <properties>
 <property name="file.encoding" value="UTF-8"/>
 <property name="file.separator" value="\"/>
@@ -60,43 +60,49 @@
 <property name="user.timezone" value="GMT+01:00"/>
 <property name="user.variant" value=""/>
 </properties>
-<testcase name="nouvelleDateEtApercuSansAlarme()" classname="AlarmeJeuTest" time="0.004">
+<testcase name="chaqueOccurrenceConserveSesReglagesEtSaPartieEnAttente()" classname="AlarmeJeuTest" time="0.018">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:AlarmeJeuTest]/[method:chaqueOccurrenceConserveSesReglagesEtSaPartieEnAttente()]
+display-name: JUnit Jupiter > AlarmeJeuTest > chaqueOccurrenceConserveSesReglagesEtSaPartieEnAttente()
+]]></system-out>
+</testcase>
+<testcase name="nouvelleDateEtApercuSansAlarme()" classname="AlarmeJeuTest" time="0.003">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:AlarmeJeuTest]/[method:nouvelleDateEtApercuSansAlarme()]
 display-name: JUnit Jupiter > AlarmeJeuTest > nouvelleDateEtApercuSansAlarme()
 ]]></system-out>
 </testcase>
-<testcase name="fileOrdonneeEtOccurrencesUniques()" classname="AlarmeJeuTest" time="0.015">
+<testcase name="fileOrdonneeEtOccurrencesUniques()" classname="AlarmeJeuTest" time="0.012">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:AlarmeJeuTest]/[method:fileOrdonneeEtOccurrencesUniques()]
 display-name: JUnit Jupiter > AlarmeJeuTest > fileOrdonneeEtOccurrencesUniques()
 ]]></system-out>
 </testcase>
-<testcase name="directionsEtSens()" classname="JeuMotsCachesTest" time="0.003">
+<testcase name="directionsEtSens()" classname="JeuMotsCachesTest" time="0.001">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:JeuMotsCachesTest]/[method:directionsEtSens()]
 display-name: JUnit Jupiter > JeuMotsCachesTest > directionsEtSens()
 ]]></system-out>
 </testcase>
-<testcase name="toutesLesGrillesSontJouables()" classname="JeuMotsCachesTest" time="0.012">
-<system-out><![CDATA[
-unique-id: [engine:junit-jupiter]/[class:JeuMotsCachesTest]/[method:toutesLesGrillesSontJouables()]
-display-name: JUnit Jupiter > JeuMotsCachesTest > toutesLesGrillesSontJouables()
-]]></system-out>
-</testcase>
-<testcase name="apercuProtegeEtFermetureInterditeJusquaLaVictoire()" classname="AlarmeJeuTest" time="0.12">
+<testcase name="apercuProtegeEtFermetureInterditeJusquaLaVictoire()" classname="AlarmeJeuTest" time="0.072">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:AlarmeJeuTest]/[method:apercuProtegeEtFermetureInterditeJusquaLaVictoire()]
 display-name: JUnit Jupiter > AlarmeJeuTest > apercuProtegeEtFermetureInterditeJusquaLaVictoire()
 ]]></system-out>
 </testcase>
-<testcase name="selectionsInvalides()" classname="JeuMotsCachesTest" time="0">
+<testcase name="selectionsInvalides()" classname="JeuMotsCachesTest" time="0.002">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:JeuMotsCachesTest]/[method:selectionsInvalides()]
 display-name: JUnit Jupiter > JeuMotsCachesTest > selectionsInvalides()
 ]]></system-out>
 </testcase>
-<testcase name="croisementsDoublonsEtVictoire()" classname="JeuMotsCachesTest" time="0.002">
+<testcase name="toutesLesCombinaisonsEtLeSecoursSontJouables()" classname="JeuMotsCachesTest" time="0.264">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:JeuMotsCachesTest]/[method:toutesLesCombinaisonsEtLeSecoursSontJouables()]
+display-name: JUnit Jupiter > JeuMotsCachesTest > toutesLesCombinaisonsEtLeSecoursSontJouables()
+]]></system-out>
+</testcase>
+<testcase name="croisementsDoublonsEtVictoire()" classname="JeuMotsCachesTest" time="0.001">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:JeuMotsCachesTest]/[method:croisementsDoublonsEtVictoire()]
 display-name: JUnit Jupiter > JeuMotsCachesTest > croisementsDoublonsEtVictoire()
@@ -108,7 +114,19 @@ unique-id: [engine:junit-jupiter]/[class:AlarmeJeuTest]/[method:progressionConse
 display-name: JUnit Jupiter > AlarmeJeuTest > progressionConserveeEtRappelsObsoletesIgnores()
 ]]></system-out>
 </testcase>
-<testcase name="recompositionConserveLaPartieEtNouvelleOccurrenceReinitialiseLeDialogue()" classname="AlarmeJeuTest" time="0.319">
+<testcase name="reglagesParDefautEtConservationLorsDesModifications()" classname="AlarmeJeuTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:AlarmeJeuTest]/[method:reglagesParDefautEtConservationLorsDesModifications()]
+display-name: JUnit Jupiter > AlarmeJeuTest > reglagesParDefautEtConservationLorsDesModifications()
+]]></system-out>
+</testcase>
+<testcase name="validationDesGrillesEtLimitesVariables()" classname="JeuMotsCachesTest" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:JeuMotsCachesTest]/[method:validationDesGrillesEtLimitesVariables()]
+display-name: JUnit Jupiter > JeuMotsCachesTest > validationDesGrillesEtLimitesVariables()
+]]></system-out>
+</testcase>
+<testcase name="recompositionConserveLaPartieEtNouvelleOccurrenceReinitialiseLeDialogue()" classname="AlarmeJeuTest" time="0.227">
 <system-out><![CDATA[
 unique-id: [engine:junit-jupiter]/[class:AlarmeJeuTest]/[method:recompositionConserveLaPartieEtNouvelleOccurrenceReinitialiseLeDialogue()]
 display-name: JUnit Jupiter > AlarmeJeuTest > recompositionConserveLaPartieEtNouvelleOccurrenceReinitialiseLeDialogue()

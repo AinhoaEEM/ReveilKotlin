@@ -5,77 +5,85 @@ sessionId: session-261207-101317-13bg
 # Objectifs
 
 ### Résultat attendu
-Lorsqu’une alarme se déclenche, une grille de mots cachés apparaît et la sonnerie continue jusqu’à ce que tous les mots aient été trouvés. La victoire arrête automatiquement la sonnerie ; aucun bouton d’arrêt ou de report n’est proposé.
+Chaque alarme dispose de son propre niveau et de son propre thème de mots cachés, choisis lors de sa création ou de sa modification. À son déclenchement, une nouvelle grille est créée selon ces réglages.
 
 ### Fonctionnement
-- Afficher une grille de 8 × 8 et trois mots français à trouver. Sélectionner un mot en cliquant sur sa première puis sa dernière lettre ; les mots peuvent être horizontaux, verticaux ou diagonaux, dans les deux sens.
-- Mettre en évidence les mots trouvés et afficher la progression. Une sélection incorrecte ou déjà trouvée ne valide pas la partie.
-- Si d’autres alarmes arrivent pendant une partie, les conserver dans l’ordre de déclenchement : chaque alarme nécessite sa propre victoire, sans interrompre la sonnerie entre deux parties.
-- Bloquer la fermeture normale de la fenêtre tant qu’une alarme est active. L’édition et l’aperçu sonore ne doivent pas interrompre l’alarme.
-
-### Limites
-Le réveil fonctionne pendant que l’application est ouverte. Une fermeture forcée du processus, une coupure du système, une mise en sourdine externe ou une défaillance audio ne peuvent pas être empêchées par l’application.
+- Proposer quatre niveaux : facile (6 × 6, 2 mots), normal (8 × 8, 3 mots), difficile (10 × 10, 5 mots) et extrême (12 × 12, 8 mots).
+- Proposer cinq thèmes : métiers, présidents de France et du monde, footballeurs, pays et animaux. Les noms de personnes sont représentés par leur nom de famille ; les mots du jeu sont affichés en majuscules sans accents ni espaces.
+- Pour les alarmes existantes ou nouvelles sans choix explicite, utiliser le niveau normal et le thème animaux. Les réglages restent en mémoire, comme les autres paramètres actuels des alarmes ; aucune persistance après fermeture n’est ajoutée.
+- Conserver la sélection par première et dernière lettre, la progression, les mots croisés et la victoire après tous les mots. La sonnerie continue jusqu’à la victoire ; les alarmes en attente nécessitent chacune leur propre partie.
+- Les grilles restent utilisables dans la fenêtre actuelle, y compris aux niveaux élevés, sans permettre de fermer ou d’arrêter l’alarme avant la victoire.
 
 # Conception technique
 
 ### Situation actuelle
-`src/main.kt` contient l’état Compose dans `App`, la vérification de l’heure et le dialogue d’alarme avec un bouton d’arrêt. `DialogueAlarme` commande l’aperçu via le même objet `Sonnerie` que l’alarme ; `main` ferme actuellement l’application sans condition. `src/Sonnerie.kt` joue les mélodies MIDI en boucle.
+`Alarme`, `DialogueAlarme` et `EtatReveil` dans `src/main.kt` portent les réglages, l’édition et la file d’attente. `src/JeuMotsCaches.kt` contient deux grilles fixes, des dimensions codées à 8 et les règles de sélection ; `src/DialogueMotsCaches.kt` dessine également toujours 8 lignes et colonnes. `test/JeuMotsCachesTest.kt` et `test/AlarmeJeuTest.kt` reposent sur ces grilles et coordonnées.
 
-### Changements
-- Conserver la coordination dans `App`, selon votre choix. Remplacer le dialogue d’arrêt par le dialogue de jeu et ne permettre l’appel d’arrêt de l’alarme qu’après vérification de la victoire. L’aperçu reste librement arrêtable lorsqu’aucune alarme ne sonne.
-- Au déclenchement, fermer ou neutraliser l’édition et arrêter son aperçu **avant** de démarrer la sonnerie. Empêcher les anciens rappels de l’éditeur de modifier ou d’arrêter le son pendant une alarme.
-- Détecter toutes les alarmes correspondant à une minute, y compris pendant une partie, et les mettre en attente sans remplacer la partie en cours. Après une victoire, passer directement à la suivante ; arrêter le son uniquement après la dernière victoire. Ne pas déclencher deux fois la même occurrence lors des vérifications répétées.
-- Partager avec la fenêtre l’état d’alarme active comme unique source de vérité pour refuser `onCloseRequest` pendant la sonnerie. Chaque occurrence possède une identité distincte afin de créer une nouvelle partie sans la réinitialiser lors des recompositions.
-- Utiliser plusieurs grilles prédéfinies et vérifiées, choisies aléatoirement : elles restent jouables sans connexion et sans risque d’échec de génération.
+### Décisions et changements
+- Conserver la coordination existante dans `EtatReveil` ; ajouter les réglages au modèle `Alarme` avec des valeurs par défaut et les exposer dans `DialogueAlarme` à la manière du choix de sonnerie. La création et la modification conservent leurs valeurs ; afficher aussi le thème et le niveau sur `CarteAlarme`. Rendre le contenu de l’éditeur défilable si nécessaire pour garder tous les choix et boutons accessibles dans la fenêtre actuelle.
+- Fournir un vocabulaire local, distinct et adapté à chaque thème. Chaque combinaison doit disposer d’au moins autant de mots admissibles que nécessaire, chaque mot ayant une longueur comprise entre 2 et la taille de grille ; normaliser les accents et espaces avant dédoublonnage et affichage.
+- Générer à chaque occurrence une grille carrée et des mots distincts selon les réglages : choisir aléatoirement les mots admissibles, tenter un placement en ligne droite dans les huit directions avec croisements compatibles, puis remplir les cases libres de lettres aléatoires. Le nombre d’essais doit être borné. En cas d’échec, placer les mots sélectionnés sur des lignes distinctes, ce qui garantit une grille complète puisque le nombre de mots ne dépasse pas le nombre de lignes ; aucune connexion ni dépendance externe n’est nécessaire.
+- Remplacer les bornes fixes de sélection et d’affichage par les dimensions réelles de la grille, tout en conservant la validation des mots dans les deux sens. Dans le dialogue, utiliser une zone de grille défilable adaptée à la fenêtre et garder des cases lisibles et cliquables même en 12 × 12 ; le défilement ne réinitialise pas la sélection ou la progression.
+- Créer la partie à partir des réglages de l’alarme au moment où son occurrence est mise en file. Les réglages et la partie de chaque occurrence restent stables pendant l’attente et les recompositions ; les rappels obsolètes, la fermeture de fenêtre, l’aperçu et la sonnerie restent protégés comme actuellement.
 
 ### Contrats
-- `PartieMotsCaches` contient la grille, les mots à trouver et les mots déjà trouvés ; une nouvelle partie commence sans mot trouvé.
-- Une sélection est valide si les deux cases définissent une ligne horizontale, verticale ou diagonale dont les lettres correspondent à un mot demandé, dans l’un ou l’autre sens. Les mots croisés restent sélectionnables et visibles.
-- Le dialogue signale la victoire seulement lorsque tous les mots distincts sont trouvés ; `App` vérifie cet état avant la transition de l’alarme.
+- `NiveauDifficulte` associe à chaque niveau sa taille et son nombre de mots ; `ThemeMotsCaches` identifie les cinq catégories et leurs libellés.
+- `Alarme` reçoit `niveau: NiveauDifficulte = NORMAL` et `theme: ThemeMotsCaches = ANIMAUX` en paramètres additionnels ; les constructions existantes continuent de fonctionner.
+- `nouvellePartieMotsCaches(niveau, theme, random)` produit une `PartieMotsCaches` initialement vierge. `EtatReveil.creerPartie` accepte le niveau et le thème afin de rester substituable dans les tests.
+- `GrilleMotsCaches` garantit une grille carrée non vide et des mots distincts non vides qui tiennent dans ses dimensions ; la génération garantit en plus leur présence effective. Les coordonnées restent zéro-indexées et les sélections hors limites sont rejetées.
 
 ### Fichiers
-- Modifier `src/main.kt` : déclenchement, file d’attente, intégration du jeu, protection de l’aperçu et fermeture de la fenêtre.
-- Ajouter `src/JeuMotsCaches.kt` : grilles et règles indépendantes de l’interface.
-- Ajouter `src/DialogueMotsCaches.kt` : grille et interactions Compose, dans le style des dialogues existants.
-- Ajouter `test/JeuMotsCachesTest.kt` et `test/AlarmeJeuTest.kt` pour les règles et les transitions ; adapter `module.yaml` uniquement si nécessaire aux tests.
+- Modifier `src/JeuMotsCaches.kt` : niveaux, thèmes, vocabulaire, génération bornée avec secours et règles indépendantes de la taille.
+- Modifier `src/main.kt` : paramètres par alarme, édition, affichage et transmission à la création des occurrences.
+- Modifier `src/DialogueMotsCaches.kt` : dimensions variables et grille accessible par défilement.
+- Modifier `test/JeuMotsCachesTest.kt` et `test/AlarmeJeuTest.kt` : couverture des combinaisons, de la génération et des transitions.
 
 ### Schéma
 ```mermaid
 graph LR
-  A[App et file d’alarmes] --> J[Dialogue de jeu]
-  J --> R[Règles de mots cachés]
-  R -->|victoire| A
-  A --> S[Sonnerie MIDI]
-  F[Fenêtre] -->|fermeture autorisée ou non| A
+  E[Éditeur alarme] --> A[Alarme avec réglages]
+  A --> R[EtatReveil et file]
+  R --> G[Générateur et vocabulaire]
+  G --> J[Dialogue de jeu]
+  J -->|victoire| R
+  R --> S[Sonnerie]
 ```
 
 # Vérification
 
-### Tests automatisés
-- Vérifier chaque grille fournie : dimensions, présence et sélection possible de tous ses mots.
-- Couvrir les sélections horizontales, verticales et diagonales dans les deux sens, les croisements, les sélections invalides et les doublons ; la victoire ne survient qu’après le dernier mot.
-- Tester les transitions avec une horloge et une sonnerie substituables : déclenchement, aperçu déjà actif, absence d’arrêt avant victoire, fermeture normale bloquée, plusieurs occurrences en attente et arrêt après la dernière victoire.
-- Vérifier qu’une recomposition ne réinitialise pas la partie et qu’une nouvelle alarme commence une nouvelle grille. Lancer les tests et la compilation du projet avec l’outillage Kotlin existant.
+### Scénarios automatisés
+- Pour les vingt couples niveau-thème et plusieurs graines aléatoires, vérifier les dimensions, le nombre et l’appartenance des mots au thème, leur unicité, leur présence et leur sélection possible jusqu’à la victoire. Forcer également le chemin de secours et le vérifier pour chaque couple.
+- Adapter les tests de directions, sens, croisements, limites, sélections invalides et doublons aux tailles variables ; vérifier que la victoire ne survient qu’au dernier mot.
+- Vérifier les valeurs par défaut, la conservation des réglages par alarme et leur transmission pour plusieurs occurrences, notamment simultanées ou en attente avec des choix différents. Conserver les tests de sonnerie, d’aperçu, de fermeture, de rappels obsolètes et de recomposition.
+- Vérifier l’affichage et les interactions des niveaux extrêmes avec défilement lorsque l’outillage de test Compose le permet ; lancer `kotlin.bat test` et `kotlin.bat build` et signaler toute limite de validation visuelle.
 
 # Delivery Steps
 
-### ✓ Step 1: Créer les règles et les grilles du jeu
-Le jeu dispose de grilles jouables et de règles de victoire testées.
+### ✓ Step 1: Générer les grilles selon le niveau et le thème
+Le moteur crée des parties jouables pour les vingt combinaisons de réglages.
 
-- Ajouter `src/JeuMotsCaches.kt` avec plusieurs grilles françaises prédéfinies et leur choix aléatoire.
-- Implémenter la sélection en ligne droite, la progression et la victoire sur tous les mots.
-- Ajouter `test/JeuMotsCachesTest.kt` pour vérifier les grilles, directions, croisements et sélections invalides.
+- Modifier `src/JeuMotsCaches.kt` pour définir les niveaux, les thèmes et leurs vocabulaires locaux normalisés.
+- Généraliser la validation des coordonnées et générer des grilles de taille variable avec placements aléatoires bornés et secours garanti.
+- Maintenir provisoirement la compatibilité avec l’appel sans paramètres et les grilles utilisées par les tests de l’alarme, jusqu’à leur adaptation à l’étape 3.
+- Adapter `test/JeuMotsCachesTest.kt` pour couvrir toutes les combinaisons, les graines, le secours et les règles existantes.
 
-### ✓ Step 2: Construire le dialogue de mots cachés
-Le joueur peut trouver les mots dans une grille Compose et suivre sa progression.
+### ✓ Step 2: Ajouter les réglages à chaque alarme
+Chaque alarme mémorise et affiche son niveau et son thème pendant la session.
 
-- Ajouter `src/DialogueMotsCaches.kt` avec sélection par deux clics et mise en évidence des mots trouvés.
-- Afficher les mots recherchés, les instructions et la progression, sans commande d’arrêt ou de fermeture.
-- Conserver la partie pendant les recompositions et signaler la victoire uniquement après résolution complète.
+- Étendre `Alarme` dans `src/main.kt` avec les valeurs par défaut et ajouter les sélecteurs à `DialogueAlarme`.
+- Conserver les choix lors de la création ou modification, les afficher sur `CarteAlarme` et garder l’éditeur utilisable dans la fenêtre actuelle.
+- Adapter les tests de modèle et d’édition disponibles aux réglages par défaut et aux choix distincts.
 
-### ✓ Step 3: Relier le jeu au cycle de l’alarme
-Chaque alarme reste active jusqu’à la victoire et les alarmes suivantes sont traitées dans l’ordre.
+### ✓ Step 3: Transmettre les choix aux parties et à la file d’attente
+Chaque occurrence lance une partie correspondant aux réglages de son alarme sans interrompre les protections existantes.
 
-- Modifier `src/main.kt` pour lancer le jeu à la sonnerie, mettre les occurrences supplémentaires en attente et autoriser l’arrêt après la dernière victoire seulement.
-- Protéger la sonnerie contre l’aperçu, les rappels de l’éditeur et la fermeture normale de la fenêtre.
-- Ajouter `test/AlarmeJeuTest.kt` avec une horloge et une sonnerie substituables ; vérifier aussi la compilation et l’ensemble des tests.
+- Modifier `EtatReveil` dans `src/main.kt` pour passer les choix à la fabrique de parties lors du déclenchement.
+- Adapter `test/AlarmeJeuTest.kt` aux nouvelles fabriques et vérifier les alarmes simultanées ou en attente avec des réglages différents.
+- Conserver les garanties de victoire, de sonnerie, de fermeture et d’isolation des rappels obsolètes.
+
+### ✓ Step 4: Adapter le dialogue aux grilles de toutes tailles
+Le joueur peut résoudre les quatre niveaux dans la fenêtre existante.
+
+- Modifier `src/DialogueMotsCaches.kt` pour dessiner les dimensions réelles et rendre les grandes grilles lisibles et défilables.
+- Préserver les deux clics, les croisements, la progression et l’état pendant le défilement et les recompositions.
+- Vérifier les interactions disponibles et lancer les tests et la compilation du projet.
