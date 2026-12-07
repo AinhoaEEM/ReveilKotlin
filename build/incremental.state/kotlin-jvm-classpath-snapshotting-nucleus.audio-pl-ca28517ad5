@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\dev\\nucleusframework\\nucleus.audio-player-jvm\\3.0.0\\nucleus.audio-player-jvm-3.0.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\dev\\nucleusframework\\nucleus.audio-player-jvm\\3.0.0\\nucleus.audio-player-jvm-3.0.0.jar": "size 14416 mtime 2026-12-07T09:47:29.8121311Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\nucleus.audio-player-jvm-3.0.0.jar-fc7b7f8b02ae0a7822f0159955c25932a6bd108059fba0a6941f9a721333a05c-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\nucleus.audio-player-jvm-3.0.0.jar-fc7b7f8b02ae0a7822f0159955c25932a6bd108059fba0a6941f9a721333a05c-2.4.20.abi": "size 1750 mtime 2026-12-07T09:47:34.9320138Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

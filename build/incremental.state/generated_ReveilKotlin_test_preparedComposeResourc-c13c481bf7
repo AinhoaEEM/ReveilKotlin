@@ -1,0 +1,17 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "%outputs%": "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\generated\\ReveilKotlin\\test\\preparedComposeResources"
+    },
+    "inputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\testComposeResources"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\testComposeResources": "MISSING"
+    },
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\arch\\core\\core-common\\2.2.0\\core-common-2.2.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\arch\\core\\core-common\\2.2.0\\core-common-2.2.0.jar": "size 11657 mtime 2026-11-27T10:39:27.5956865Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\core-common-2.2.0.jar-ed39ebb2008a542b1ceb21d43440104e6d11f4ff8fa9778a01c3001a062e8038-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\core-common-2.2.0.jar-ed39ebb2008a542b1ceb21d43440104e6d11f4ff8fa9778a01c3001a062e8038-2.4.20.abi": "size 3098 mtime 2026-12-07T09:13:25.4087483Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

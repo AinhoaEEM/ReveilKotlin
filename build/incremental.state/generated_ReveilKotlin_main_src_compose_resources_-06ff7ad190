@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "%outputs%": "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\generated\\ReveilKotlin\\main\\src\\compose\\resources\\accessors",
+        "makeAccessorsPublic": "false",
+        "packageName": "\"reveilkotlin.generated.resources\"",
+        "packagingDir": "\"composeResources/reveilkotlin.generated.resources/\"",
+        "resClassName": "\"Res\""
+    },
+    "inputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\generated\\ReveilKotlin\\main\\preparedComposeResources"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\generated\\ReveilKotlin\\main\\preparedComposeResources": "MISSING"
+    },
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

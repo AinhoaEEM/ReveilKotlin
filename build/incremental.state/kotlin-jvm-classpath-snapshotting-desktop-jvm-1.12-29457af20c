@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\desktop\\desktop-jvm\\1.12.1\\desktop-jvm-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\desktop\\desktop-jvm\\1.12.1\\desktop-jvm-1.12.1.jar": "size 9333 mtime 2026-11-27T10:39:27.5714527Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\desktop-jvm-1.12.1.jar-932a0ab00681bc3662a779e453df85dfdac28d701d560dec644e29496a0094de-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\desktop-jvm-1.12.1.jar-932a0ab00681bc3662a779e453df85dfdac28d701d560dec644e29496a0094de-2.4.20.abi": "size 287 mtime 2026-12-07T09:13:24.9399756Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

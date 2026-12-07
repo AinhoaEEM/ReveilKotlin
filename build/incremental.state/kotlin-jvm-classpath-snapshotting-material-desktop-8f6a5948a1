@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\material\\material-desktop\\1.12.1\\material-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\material\\material-desktop\\1.12.1\\material-desktop-1.12.1.jar": "size 1474003 mtime 2026-11-27T10:39:27.9316752Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\material-desktop-1.12.1.jar-5c5570e01caa8485921bfd096bfbb6522a14063df7ed049cb095208d6610bc0b-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\material-desktop-1.12.1.jar-5c5570e01caa8485921bfd096bfbb6522a14063df7ed049cb095208d6610bc0b-2.4.20.abi": "size 108050 mtime 2026-12-07T09:13:25.4017508Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

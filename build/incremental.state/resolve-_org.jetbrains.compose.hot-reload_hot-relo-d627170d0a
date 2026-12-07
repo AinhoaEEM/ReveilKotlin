@@ -1,0 +1,31 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "repositories": "https://repo1.maven.org/maven2"
+    },
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-agent\\1.2.0\\hot-reload-agent-1.2.0-standalone.jar",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-runtime-jvm\\1.2.0\\hot-reload-runtime-jvm-1.2.0.jar",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.1.21\\kotlin-stdlib-2.1.21.jar",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-devtools-api\\1.2.0\\hot-reload-devtools-api-1.2.0.jar",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-core\\1.2.0\\hot-reload-core-1.2.0.jar",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-orchestration\\1.2.0\\hot-reload-orchestration-1.2.0.jar",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-annotations-jvm\\1.2.0\\hot-reload-annotations-jvm-1.2.0.jar"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar": "size 17536 mtime 2026-11-27T10:48:38.8017709Z",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-agent\\1.2.0\\hot-reload-agent-1.2.0-standalone.jar": "size 2346902 mtime 2026-11-27T10:48:38.8773542Z",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-annotations-jvm\\1.2.0\\hot-reload-annotations-jvm-1.2.0.jar": "size 3785 mtime 2026-11-27T10:48:38.6657543Z",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-core\\1.2.0\\hot-reload-core-1.2.0.jar": "size 417526 mtime 2026-11-27T10:48:38.7319037Z",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-devtools-api\\1.2.0\\hot-reload-devtools-api-1.2.0.jar": "size 69308 mtime 2026-11-27T10:48:38.6697536Z",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-orchestration\\1.2.0\\hot-reload-orchestration-1.2.0.jar": "size 531010 mtime 2026-11-27T10:48:38.766379Z",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\hot-reload\\hot-reload-runtime-jvm\\1.2.0\\hot-reload-runtime-jvm-1.2.0.jar": "size 583773 mtime 2026-11-27T10:48:38.7653618Z",
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.1.21\\kotlin-stdlib-2.1.21.jar": "size 1724058 mtime 2026-11-27T10:48:38.8573518Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

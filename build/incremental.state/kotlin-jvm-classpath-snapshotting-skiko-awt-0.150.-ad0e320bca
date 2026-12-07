@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\skiko\\skiko-awt\\0.150.1\\skiko-awt-0.150.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\skiko\\skiko-awt\\0.150.1\\skiko-awt-0.150.1.jar": "size 1261676 mtime 2026-11-27T10:39:27.8063073Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\skiko-awt-0.150.1.jar-f57a6fe617a9c3c6cd7a1b8bfee989c74634a4d26b86f1f24b68e81470eff024-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\skiko-awt-0.150.1.jar-f57a6fe617a9c3c6cd7a1b8bfee989c74634a4d26b86f1f24b68e81470eff024-2.4.20.abi": "size 168965 mtime 2026-12-07T09:13:25.6477489Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

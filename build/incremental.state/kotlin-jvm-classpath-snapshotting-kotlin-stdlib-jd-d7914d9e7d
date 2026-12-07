@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk8\\1.8.0\\kotlin-stdlib-jdk8-1.8.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk8\\1.8.0\\kotlin-stdlib-jdk8-1.8.0.jar": "size 968 mtime 2026-12-05T12:23:50.4423194Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\kotlin-stdlib-jdk8-1.8.0.jar-dc0b7d3a4f3d432ec3860a6d0aa548fb8e4f96c368abeaac3a3c3c86b9a50791-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\kotlin-stdlib-jdk8-1.8.0.jar-dc0b7d3a4f3d432ec3860a6d0aa548fb8e4f96c368abeaac3a3c3c86b9a50791-2.4.20.abi": "size 4 mtime 2026-12-07T09:33:58.9905722Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

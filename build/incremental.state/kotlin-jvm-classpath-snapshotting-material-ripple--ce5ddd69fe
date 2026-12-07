@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\material\\material-ripple-desktop\\1.12.1\\material-ripple-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\material\\material-ripple-desktop\\1.12.1\\material-ripple-desktop-1.12.1.jar": "size 77289 mtime 2026-11-27T10:39:28.0887366Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\material-ripple-desktop-1.12.1.jar-f5e01c1ee79a55ae92950d218d29dfc745c61535d53420aaf330f0bf35e0e4cc-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\material-ripple-desktop-1.12.1.jar-f5e01c1ee79a55ae92950d218d29dfc745c61535d53420aaf330f0bf35e0e4cc-2.4.20.abi": "size 7439 mtime 2026-12-07T09:13:24.9798156Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

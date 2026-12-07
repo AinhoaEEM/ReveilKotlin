@@ -1,0 +1,18 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "%outputs%": "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\MergedPreparedComposeResourcesDirArtifact\\ReveilKotlinjvm",
+        "packagingDir": "\"composeResources/reveilkotlin.generated.resources/\""
+    },
+    "inputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\generated\\ReveilKotlin\\main\\preparedComposeResources"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\generated\\ReveilKotlin\\main\\preparedComposeResources": "MISSING"
+    },
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

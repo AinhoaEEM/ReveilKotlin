@@ -1,0 +1,18 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "%outputs%": "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\generated\\ReveilKotlin\\main\\src\\compose\\resources\\commonResClass",
+        "makeAccessorsPublic": "false",
+        "packageName": "\"reveilkotlin.generated.resources\"",
+        "packagingDir": "\"composeResources/reveilkotlin.generated.resources/\"",
+        "resClassName": "\"Res\"",
+        "shouldGenerateCode": "false"
+    },
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

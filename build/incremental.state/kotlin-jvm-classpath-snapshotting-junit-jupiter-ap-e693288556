@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\jupiter\\junit-jupiter-api\\5.10.1\\junit-jupiter-api-5.10.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\jupiter\\junit-jupiter-api\\5.10.1\\junit-jupiter-api-5.10.1.jar": "size 210958 mtime 2026-11-27T10:39:27.8463822Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\junit-jupiter-api-5.10.1.jar-4389161ca5f2f511a7f9f970f2753f127594d2c592ba04d4abafa10290a20263-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\junit-jupiter-api-5.10.1.jar-4389161ca5f2f511a7f9f970f2753f127594d2c592ba04d4abafa10290a20263-2.4.20.abi": "size 53150 mtime 2026-12-07T10:07:06.1002003Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\dev\\nucleusframework\\nucleus.media-engine-jvm\\3.0.0\\nucleus.media-engine-jvm-3.0.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\dev\\nucleusframework\\nucleus.media-engine-jvm\\3.0.0\\nucleus.media-engine-jvm-3.0.0.jar": "size 645364 mtime 2026-12-07T09:47:30.1335645Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\nucleus.media-engine-jvm-3.0.0.jar-edec9bd9c5b8e565d42abc03fdb006d6a3444d8ed0d2b8195d0a54b7fcae7785-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\nucleus.media-engine-jvm-3.0.0.jar-edec9bd9c5b8e565d42abc03fdb006d6a3444d8ed0d2b8195d0a54b7fcae7785-2.4.20.abi": "size 32582 mtime 2026-12-07T09:47:35.3915094Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

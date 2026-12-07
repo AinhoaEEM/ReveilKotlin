@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\ui\\ui-tooling-preview-desktop\\1.12.1\\ui-tooling-preview-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\ui\\ui-tooling-preview-desktop\\1.12.1\\ui-tooling-preview-desktop-1.12.1.jar": "size 27737 mtime 2026-11-27T10:39:27.6972029Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\ui-tooling-preview-desktop-1.12.1.jar-6a671571dc3c2f0613b17869176208f26799feda531e6a5bdec59277478c1f98-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\ui-tooling-preview-desktop-1.12.1.jar-6a671571dc3c2f0613b17869176208f26799feda531e6a5bdec59277478c1f98-2.4.20.abi": "size 7138 mtime 2026-12-07T09:13:24.9259758Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

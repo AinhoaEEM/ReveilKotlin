@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\ui\\ui-unit-desktop\\1.12.1\\ui-unit-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\ui\\ui-unit-desktop\\1.12.1\\ui-unit-desktop-1.12.1.jar": "size 91734 mtime 2026-11-27T10:39:27.5137959Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\ui-unit-desktop-1.12.1.jar-69d33298c529a2ad292b7363cb6cab14308e39c467ad40d5444ad2aa2f7595b0-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\ui-unit-desktop-1.12.1.jar-69d33298c529a2ad292b7363cb6cab14308e39c467ad40d5444ad2aa2f7595b0-2.4.20.abi": "size 11521 mtime 2026-12-07T09:13:25.2891602Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\ru\\titovtima\\MusicTheory-jvm\\1.0\\MusicTheory-jvm-1.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\ru\\titovtima\\MusicTheory-jvm\\1.0\\MusicTheory-jvm-1.0.jar": "size 48014 mtime 2026-12-05T12:23:50.0085736Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\MusicTheory-jvm-1.0.jar-37c4c4a3a02d41add4d6e042b8682251e3d5c7a58a21bc05babe12fd8ad322f4-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\MusicTheory-jvm-1.0.jar-37c4c4a3a02d41add4d6e042b8682251e3d5c7a58a21bc05babe12fd8ad322f4-2.4.20.abi": "size 6847 mtime 2026-12-07T09:33:59.163757Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,7 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:02.942 INFO  :ReveilKotlin:compileJvmTest Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+00:13.573 INFO  :ReveilKotlin:compileJvmTest MessagesKt                Compilation successful for 'ReveilKotlin' [jvm tests]
+00:13.722 INFO  :ReveilKotlin:testJvm     Slf4jExtensionsKt         Testing module 'ReveilKotlin' for platform 'jvm'...
+00:16.022 ERROR                           MainKt                    JVM tests failed for module 'ReveilKotlin' with exit code 1 (see errors above)

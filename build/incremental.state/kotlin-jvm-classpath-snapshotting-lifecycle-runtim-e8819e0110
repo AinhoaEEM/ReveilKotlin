@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\androidx\\lifecycle\\lifecycle-runtime-compose-desktop\\2.9.6\\lifecycle-runtime-compose-desktop-2.9.6.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\androidx\\lifecycle\\lifecycle-runtime-compose-desktop\\2.9.6\\lifecycle-runtime-compose-desktop-2.9.6.jar": "size 452 mtime 2026-11-27T10:39:28.230553Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\lifecycle-runtime-compose-desktop-2.9.6.jar-38a0e80dcef682aef224c3a51ab23040c3db5113bb24cff8bf0d3e4cd0ba9ce2-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\lifecycle-runtime-compose-desktop-2.9.6.jar-38a0e80dcef682aef224c3a51ab23040c3db5113bb24cff8bf0d3e4cd0ba9ce2-2.4.20.abi": "size 4 mtime 2026-12-07T09:13:25.1718159Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

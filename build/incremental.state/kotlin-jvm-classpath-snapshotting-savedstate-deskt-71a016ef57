@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\savedstate\\savedstate-desktop\\1.4.0\\savedstate-desktop-1.4.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\savedstate\\savedstate-desktop\\1.4.0\\savedstate-desktop-1.4.0.jar": "size 82073 mtime 2026-11-27T10:39:28.2193289Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\savedstate-desktop-1.4.0.jar-699e4b7d6c026c16b7ef6eba281e29ddf7b5a57f3d2741cefea566a136575c01-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\savedstate-desktop-1.4.0.jar-699e4b7d6c026c16b7ef6eba281e29ddf7b5a57f3d2741cefea566a136575c01-2.4.20.abi": "size 13986 mtime 2026-12-07T09:13:25.3647455Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

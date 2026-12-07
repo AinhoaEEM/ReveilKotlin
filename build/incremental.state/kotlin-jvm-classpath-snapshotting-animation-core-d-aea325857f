@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\animation\\animation-core-desktop\\1.12.1\\animation-core-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\animation\\animation-core-desktop\\1.12.1\\animation-core-desktop-1.12.1.jar": "size 397123 mtime 2026-11-27T10:39:28.1217346Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\animation-core-desktop-1.12.1.jar-cb8fdb9aa220ea6424c245828b8637656cdeec603375357eac0aaafe19b24a5f-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\animation-core-desktop-1.12.1.jar-cb8fdb9aa220ea6424c245828b8637656cdeec603375357eac0aaafe19b24a5f-2.4.20.abi": "size 53701 mtime 2026-12-07T09:13:25.1268158Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\foundation\\foundation-layout-desktop\\1.12.1\\foundation-layout-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\foundation\\foundation-layout-desktop\\1.12.1\\foundation-layout-desktop-1.12.1.jar": "size 679331 mtime 2026-11-27T10:39:27.5956865Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\foundation-layout-desktop-1.12.1.jar-5dc9c3a7d457adb6419660033bd4e9d974939b6d3fdcf2a7632c7f7a5f1ad362-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\foundation-layout-desktop-1.12.1.jar-5dc9c3a7d457adb6419660033bd4e9d974939b6d3fdcf2a7632c7f7a5f1ad362-2.4.20.abi": "size 104716 mtime 2026-12-07T09:13:25.4657478Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

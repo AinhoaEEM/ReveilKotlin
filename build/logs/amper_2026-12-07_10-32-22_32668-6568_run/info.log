@@ -1,0 +1,41 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:06.917 ERROR :ReveilKotlin:resolveDependenciesJvm LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\module.yaml:5:5: Unable to resolve dependency ru.titovtima:MusicTheory-jvm:1.1.2
+  Unable to download checksums of file MusicTheory-jvm-1.1.2.pom
+  Unable to download checksums of file MusicTheory-jvm-1.1.2.module
+Repositories used for resolution:
+  - https://repo1.maven.org/maven2
+  - https://maven.google.com
+00:06.929 ERROR :ReveilKotlin:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies of module 'ReveilKotlin' failed
+fragments: main
+repositories:
+  https://repo1.maven.org/maven2
+  https://maven.google.com
+direct dependencies:
+  
+all dependencies:
+  org.jetbrains.compose.components:components-resources:1.12.1
+  org.jetbrains.compose.desktop:desktop-jvm-windows-x64:1.12.1
+  org.jetbrains.compose.runtime:runtime:1.12.1
+  org.jetbrains.kotlin:kotlin-stdlib:2.4.20
+  ru.titovtima:MusicTheory:1.1.2
+platform: JVM: org.jetbrains.amper.cli.UserReadableError: Unable to resolve dependencies for module ReveilKotlin, see the errors above.
+	at org.jetbrains.amper.cli.UserReadableErrorKt.userReadableError(UserReadableError.kt:40)
+	at org.jetbrains.amper.cli.UserReadableErrorKt.userReadableError$default(UserReadableError.kt:35)
+	at org.jetbrains.amper.CliReportingMavenResolver.handleProblems(CliReportingMavenResolver.kt:26)
+	at org.jetbrains.amper.frontend.dr.resolver.MavenResolver.resolveAndReport(MavenResolver.kt:112)
+	at org.jetbrains.amper.frontend.dr.resolver.MavenResolver.access$resolveAndReport(MavenResolver.kt:36)
+	at org.jetbrains.amper.frontend.dr.resolver.MavenResolver$resolveAndReport$1.invokeSuspend(MavenResolver.kt)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.UndispatchedCoroutine.afterResume(CoroutineContext.kt:278)
+	at kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:101)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:47)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+00:06.972 ERROR                           MainKt                    Task ':ReveilKotlin:resolveDependenciesJvm' failed: Unable to resolve dependencies for module ReveilKotlin, see the errors above.

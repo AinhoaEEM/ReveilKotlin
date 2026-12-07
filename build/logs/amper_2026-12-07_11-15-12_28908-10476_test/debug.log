@@ -1,0 +1,123 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:01.971 DEBUG                           MockProjectInitializer$DebugLogger Loaded text for file C:\Users\ainho\OneDrive\Documents\ReveilKotlin\module.yaml
+00:02.506 DEBUG :ReveilKotlin:resolveDependenciesJvmTest ResolveExternalDependenciesTask$Companion resolve dependencies ReveilKotlin -- test -- org.jetbrains.compose.components:components-resources:1.12.1 org.jetbrains.compose.desktop:desktop-jvm-windows-x64:1.12.1 org.jetbrains.compose.runtime:runtime:1.12.1 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 org.jetbrains.kotlin:kotlin-test-junit5:2.4.20 ru.titovtima:MusicTheory-jvm:1.0 -- resolvePlatform=jvm nativeTarget=null wasmTarget=null
+00:02.515 DEBUG :ReveilKotlin:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies ReveilKotlin -- main -- org.jetbrains.compose.components:components-resources:1.12.1 org.jetbrains.compose.desktop:desktop-jvm-windows-x64:1.12.1 org.jetbrains.compose.runtime:runtime:1.12.1 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 ru.titovtima:MusicTheory-jvm:1.0 -- resolvePlatform=jvm nativeTarget=null wasmTarget=null
+00:02.537 DEBUG provideJdk25-auto-distributions-any JdkProvider               JAVA_HOME is not set (or empty). The Kotlin Toolchain will provision a JDK instead.
+00:02.546 DEBUG generated\ReveilKotlin\main\src\compose\resources\commonResClass IncrementalCache          [inc] 'generated\ReveilKotlin\main\src\compose\resources\commonResClass' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_main_src_compose_resources_-88d28a1e00'
+00:02.546 DEBUG generated\ReveilKotlin\test\preparedComposeResources IncrementalCache          [inc] 'generated\ReveilKotlin\test\preparedComposeResources' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_test_preparedComposeResourc-c13c481bf7'
+00:02.557 DEBUG generated\ReveilKotlin\test\src\compose\resources\accessors IncrementalCache          [inc] 'generated\ReveilKotlin\test\src\compose\resources\accessors' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_test_src_compose_resources_-6415f709b5'
+00:02.559 DEBUG :ReveilKotlin:resolveDependenciesJvm IncrementalCache          [inc] 'ReveilKotlin:jvm:main' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\ReveilKotlin_jvm_main-254ef47bc9'
+00:02.561 DEBUG artifacts\MergedPreparedComposeResourcesDirArtifact\ReveilKotlinjvmTest IncrementalCache          [inc] 'artifacts\MergedPreparedComposeResourcesDirArtifact\ReveilKotlinjvmTest' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\artifacts_MergedPreparedComposeResourcesDirArtifac-f112c2d792'
+00:02.566 DEBUG artifacts\JvmResourcesDirArtifact\ReveilKotlintest IncrementalCache          [inc] 'artifacts\JvmResourcesDirArtifact\ReveilKotlintest' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\artifacts_JvmResourcesDirArtifact_ReveilKotlintest-a89a259ae3'
+00:02.566 DEBUG :ReveilKotlin:downloadCompilerPluginsTest IncrementalCache          [inc] 'resolve-org.jetbrains.kotlin-kotlin-compose-compiler-plugin-embeddable-2.4.20' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\resolve-org.jetbrains.kotlin-kotlin-compose-compil-f4292e0c54'
+00:02.567 DEBUG generated\ReveilKotlin\main\preparedComposeResources IncrementalCache          [inc] 'generated\ReveilKotlin\main\preparedComposeResources' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_main_preparedComposeResourc-499ba8bf4d'
+00:02.570 DEBUG provideKotlinToolchains2.4.20 IncrementalCache          [inc] 'resolve-org.jetbrains.kotlin-kotlin-build-tools-impl-2.4.20' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\resolve-org.jetbrains.kotlin-kotlin-build-tools-im-c158279dfa'
+00:02.574 DEBUG artifacts\MergedPreparedComposeResourcesDirArtifact\ReveilKotlinjvm IncrementalCache          [inc] 'artifacts\MergedPreparedComposeResourcesDirArtifact\ReveilKotlinjvm' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\artifacts_MergedPreparedComposeResourcesDirArtifac-2bde34499b'
+00:02.581 DEBUG :ReveilKotlin:downloadCompilerPluginsMain IncrementalCache          [inc] 'resolve-org.jetbrains.kotlin-kotlin-compose-compiler-plugin-embeddable-2.4.20' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\resolve-org.jetbrains.kotlin-kotlin-compose-compil-f4292e0c54'
+00:02.583 DEBUG artifacts\JvmResourcesDirArtifact\ReveilKotlinmain IncrementalCache          [inc] 'artifacts\JvmResourcesDirArtifact\ReveilKotlinmain' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\artifacts_JvmResourcesDirArtifact_ReveilKotlinmain-ea8bc06707'
+00:02.591 DEBUG :ReveilKotlin:resolveDependenciesJvmTest IncrementalCache          [inc] 'ReveilKotlin:jvm:test' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\ReveilKotlin_jvm_test-1c6e773ba7'
+00:02.591 DEBUG generated\ReveilKotlin\main\src\compose\resources\accessors IncrementalCache          [inc] 'generated\ReveilKotlin\main\src\compose\resources\accessors' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_main_src_compose_resources_-06ff7ad190'
+00:02.600 DEBUG generated\ReveilKotlin\main\src\compose\resources\collectors IncrementalCache          [inc] 'generated\ReveilKotlin\main\src\compose\resources\collectors' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_main_src_compose_resources_-4876d12517'
+00:02.653 DEBUG :ReveilKotlin:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies ReveilKotlin -- main -- org.jetbrains.compose.components:components-resources:1.12.1 org.jetbrains.compose.desktop:desktop-jvm-windows-x64:1.12.1 org.jetbrains.compose.runtime:runtime:1.12.1 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 ru.titovtima:MusicTheory-jvm:1.0 -- resolvePlatform=JVM nativeTarget=null
+wasmTarget=null
+https://repo1.maven.org/maven2 https://maven.google.com resolved to:
+  .m2.cache\ru\titovtima\MusicTheory-jvm\1.0\MusicTheory-jvm-1.0.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib\2.4.20\kotlin-stdlib-2.4.20.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib-jdk8\1.8.0\kotlin-stdlib-jdk8-1.8.0.jar
+  .m2.cache\org\jetbrains\annotations\23.0.0\annotations-23.0.0.jar
+  .m2.cache\org\jetbrains\compose\runtime\runtime-desktop\1.12.1\runtime-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\components\components-resources-desktop\1.12.1\components-resources-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\desktop\desktop-jvm\1.12.1\desktop-jvm-1.12.1.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib-jdk7\1.8.0\kotlin-stdlib-jdk7-1.8.0.jar
+  .m2.cache\androidx\compose\runtime\runtime-desktop\1.12.1\runtime-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\foundation\foundation-desktop\1.12.1\foundation-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\material\material-desktop\1.12.1\material-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-desktop\1.12.1\ui-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-tooling-preview-desktop\1.12.1\ui-tooling-preview-desktop-1.12.1.jar
+  .m2.cache\androidx\compose\runtime\runtime-annotation-jvm\1.12.1\runtime-annotation-jvm-1.12.1.jar
+  .m2.cache\org\jetbrains\kotlinx\kotlinx-coroutines-core-jvm\1.9.0\kotlinx-coroutines-core-jvm-1.9.0.jar
+  .m2.cache\androidx\collection\collection-jvm\1.5.0\collection-jvm-1.5.0.jar
+  .m2.cache\org\jetbrains\compose\animation\animation-desktop\1.12.1\animation-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\skiko\skiko-awt\0.150.1\skiko-awt-0.150.1.jar
+  .m2.cache\org\jetbrains\compose\animation\animation-core-desktop\1.12.1\animation-core-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\material\material-ripple-desktop\1.12.1\material-ripple-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-text-desktop\1.12.1\ui-text-desktop-1.12.1.jar
+  .m2.cache\androidx\annotation\annotation-jvm\1.9.1\annotation-jvm-1.9.1.jar
+  .m2.cache\androidx\compose\runtime\runtime-retain-desktop\1.12.1\runtime-retain-desktop-1.12.1.jar
+  .m2.cache\androidx\savedstate\savedstate-compose-desktop\1.4.0\savedstate-compose-desktop-1.4.0.jar
+  .m2.cache\org\jetbrains\androidx\lifecycle\lifecycle-runtime-compose-desktop\2.9.6\lifecycle-runtime-compose-desktop-2.9.6.jar
+  .m2.cache\org\jetbrains\compose\runtime\runtime-saveable-desktop\1.12.1\runtime-saveable-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-geometry-desktop\1.12.1\ui-geometry-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-graphics-desktop\1.12.1\ui-graphics-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-unit-desktop\1.12.1\ui-unit-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-util-desktop\1.12.1\ui-util-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\foundation\foundation-layout-desktop\1.12.1\foundation-layout-desktop-1.12.1.jar
+  .m2.cache\androidx\savedstate\savedstate-desktop\1.4.0\savedstate-desktop-1.4.0.jar
+  .m2.cache\androidx\lifecycle\lifecycle-runtime-compose-desktop\2.11.0\lifecycle-runtime-compose-desktop-2.11.0.jar
+  .m2.cache\androidx\compose\runtime\runtime-saveable-desktop\1.12.1\runtime-saveable-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\androidx\savedstate\savedstate-compose-desktop\1.3.6\savedstate-compose-desktop-1.3.6.jar
+  .m2.cache\androidx\lifecycle\lifecycle-runtime-desktop\2.11.0\lifecycle-runtime-desktop-2.11.0.jar
+  .m2.cache\org\jetbrains\kotlinx\kotlinx-serialization-core-jvm\1.7.3\kotlinx-serialization-core-jvm-1.7.3.jar
+  .m2.cache\androidx\arch\core\core-common\2.2.0\core-common-2.2.0.jar
+  .m2.cache\androidx\lifecycle\lifecycle-common-jvm\2.11.0\lifecycle-common-jvm-2.11.0.jar
+  .m2.cache\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar
+00:02.653 DEBUG :ReveilKotlin:resolveDependenciesJvmTest ResolveExternalDependenciesTask$Companion resolve dependencies ReveilKotlin -- test -- org.jetbrains.compose.components:components-resources:1.12.1 org.jetbrains.compose.desktop:desktop-jvm-windows-x64:1.12.1 org.jetbrains.compose.runtime:runtime:1.12.1 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 org.jetbrains.kotlin:kotlin-test-junit5:2.4.20 ru.titovtima:MusicTheory-jvm:1.0 -- resolvePlatform=JVM nativeTarget=null
+wasmTarget=null
+https://repo1.maven.org/maven2 https://maven.google.com resolved to:
+  .m2.cache\ru\titovtima\MusicTheory-jvm\1.0\MusicTheory-jvm-1.0.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib\2.4.20\kotlin-stdlib-2.4.20.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-test-junit5\2.4.20\kotlin-test-junit5-2.4.20.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib-jdk8\1.8.0\kotlin-stdlib-jdk8-1.8.0.jar
+  .m2.cache\org\jetbrains\annotations\23.0.0\annotations-23.0.0.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-test\2.4.20\kotlin-test-2.4.20.jar
+  .m2.cache\org\junit\jupiter\junit-jupiter-api\5.10.1\junit-jupiter-api-5.10.1.jar
+  .m2.cache\org\jetbrains\compose\runtime\runtime-desktop\1.12.1\runtime-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\components\components-resources-desktop\1.12.1\components-resources-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\desktop\desktop-jvm\1.12.1\desktop-jvm-1.12.1.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib-jdk7\1.8.0\kotlin-stdlib-jdk7-1.8.0.jar
+  .m2.cache\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar
+  .m2.cache\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar
+  .m2.cache\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar
+  .m2.cache\androidx\compose\runtime\runtime-desktop\1.12.1\runtime-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\foundation\foundation-desktop\1.12.1\foundation-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\material\material-desktop\1.12.1\material-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-desktop\1.12.1\ui-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-tooling-preview-desktop\1.12.1\ui-tooling-preview-desktop-1.12.1.jar
+  .m2.cache\androidx\compose\runtime\runtime-annotation-jvm\1.12.1\runtime-annotation-jvm-1.12.1.jar
+  .m2.cache\org\jetbrains\kotlinx\kotlinx-coroutines-core-jvm\1.9.0\kotlinx-coroutines-core-jvm-1.9.0.jar
+  .m2.cache\androidx\collection\collection-jvm\1.5.0\collection-jvm-1.5.0.jar
+  .m2.cache\org\jetbrains\compose\animation\animation-desktop\1.12.1\animation-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\skiko\skiko-awt\0.150.1\skiko-awt-0.150.1.jar
+  .m2.cache\org\jetbrains\compose\animation\animation-core-desktop\1.12.1\animation-core-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\material\material-ripple-desktop\1.12.1\material-ripple-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-text-desktop\1.12.1\ui-text-desktop-1.12.1.jar
+  .m2.cache\androidx\annotation\annotation-jvm\1.9.1\annotation-jvm-1.9.1.jar
+  .m2.cache\androidx\compose\runtime\runtime-retain-desktop\1.12.1\runtime-retain-desktop-1.12.1.jar
+  .m2.cache\androidx\savedstate\savedstate-compose-desktop\1.4.0\savedstate-compose-desktop-1.4.0.jar
+  .m2.cache\org\jetbrains\androidx\lifecycle\lifecycle-runtime-compose-desktop\2.9.6\lifecycle-runtime-compose-desktop-2.9.6.jar
+  .m2.cache\org\jetbrains\compose\runtime\runtime-saveable-desktop\1.12.1\runtime-saveable-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-geometry-desktop\1.12.1\ui-geometry-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-graphics-desktop\1.12.1\ui-graphics-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-unit-desktop\1.12.1\ui-unit-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\ui\ui-util-desktop\1.12.1\ui-util-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\compose\foundation\foundation-layout-desktop\1.12.1\foundation-layout-desktop-1.12.1.jar
+  .m2.cache\androidx\savedstate\savedstate-desktop\1.4.0\savedstate-desktop-1.4.0.jar
+  .m2.cache\androidx\lifecycle\lifecycle-runtime-compose-desktop\2.11.0\lifecycle-runtime-compose-desktop-2.11.0.jar
+  .m2.cache\androidx\compose\runtime\runtime-saveable-desktop\1.12.1\runtime-saveable-desktop-1.12.1.jar
+  .m2.cache\org\jetbrains\androidx\savedstate\savedstate-compose-desktop\1.3.6\savedstate-compose-desktop-1.3.6.jar
+  .m2.cache\androidx\lifecycle\lifecycle-runtime-desktop\2.11.0\lifecycle-runtime-desktop-2.11.0.jar
+  .m2.cache\org\jetbrains\kotlinx\kotlinx-serialization-core-jvm\1.7.3\kotlinx-serialization-core-jvm-1.7.3.jar
+  .m2.cache\androidx\arch\core\core-common\2.2.0\core-common-2.2.0.jar
+  .m2.cache\androidx\lifecycle\lifecycle-common-jvm\2.11.0\lifecycle-common-jvm-2.11.0.jar
+  .m2.cache\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar
+00:02.655 DEBUG provideJdk25-auto-distributions-any IncrementalCache          [inc] 'jdk-provisioning_{"majorVersion":25}' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\jdk-provisioning___majorVersion__25_-a1d432fb5a'
+00:02.668 DEBUG :ReveilKotlin:compileJvm  JvmCompileTask            compile ReveilKotlin -- main
+00:02.699 DEBUG :ReveilKotlin:compileJvm  IncrementalCache          [inc] ':ReveilKotlin:compileJvm' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\_ReveilKotlin_compileJvm-ad47529acc'
+00:02.706 DEBUG :ReveilKotlin:compileJvmTest JvmCompileTask            compile ReveilKotlin -- test
+00:02.722 DEBUG :ReveilKotlin:jarJvm      IncrementalCache          [inc] ':ReveilKotlin:jarJvm' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\_ReveilKotlin_jarJvm-2698cd0cdc'
+00:02.738 DEBUG :ReveilKotlin:compileJvmTest IncrementalCache          [inc] ':ReveilKotlin:compileJvmTest' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\_ReveilKotlin_compileJvmTest-3c0400c79e'
+00:02.859 DEBUG :ReveilKotlin:testJvm     IncrementalCache          [inc] 'extract-junit-listeners-classpath' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\extract-junit-listeners-classpath-8605e841e1'
+00:02.868 INFO  :ReveilKotlin:testJvm     Slf4jExtensionsKt         Testing module 'ReveilKotlin' for platform 'jvm'...
+00:02.876 DEBUG :ReveilKotlin:testJvm     ProcessRunner             [cmd] C:\Users\ainho\AppData\Local\JetBrains\Kotlin\extract.cache\27a5a85f3b-OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip.90529c.d\jdk-25.0.5.1+2\bin\java.exe @C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\temp\java-args-12157093254458001533.txt

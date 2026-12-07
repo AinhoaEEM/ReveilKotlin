@@ -1,0 +1,15 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:03.158 INFO  :ReveilKotlin:compileJvm  Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+00:09.597 ERROR :ReveilKotlin:compileJvm  LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\src\main.kt:8:34: Unresolved reference 'icons'.
+00:09.598 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/main.kt:8:34: Unresolved reference 'icons'.
+00:09.602 ERROR :ReveilKotlin:compileJvm  LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\src\main.kt:9:34: Unresolved reference 'icons'.
+00:09.603 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/main.kt:9:34: Unresolved reference 'icons'.
+00:09.614 ERROR :ReveilKotlin:compileJvm  LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\src\main.kt:10:34: Unresolved reference 'icons'.
+00:09.616 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/main.kt:10:34: Unresolved reference 'icons'.
+00:09.628 ERROR :ReveilKotlin:compileJvm  LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\src\main.kt:54:30: Unresolved reference 'Icons'.
+00:09.628 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/main.kt:54:30: Unresolved reference 'Icons'.
+00:09.631 ERROR :ReveilKotlin:compileJvm  LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\src\main.kt:114:26: Unresolved reference 'Icons'.
+00:09.631 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/main.kt:114:26: Unresolved reference 'Icons'.
+00:09.714 ERROR                           MainKt                    Task ':ReveilKotlin:compileJvm' failed: Kotlin compilation failed with 5 errors (see above)

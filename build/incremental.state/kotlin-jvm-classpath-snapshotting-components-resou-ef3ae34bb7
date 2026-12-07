@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\components\\components-resources-desktop\\1.12.1\\components-resources-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\components\\components-resources-desktop\\1.12.1\\components-resources-desktop-1.12.1.jar": "size 236078 mtime 2026-11-27T10:39:27.5876263Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\components-resources-desktop-1.12.1.jar-fd84b5db5b249564882f1e721beade2e07f37876f307d0b374aac9158fb3c03b-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\components-resources-desktop-1.12.1.jar-fd84b5db5b249564882f1e721beade2e07f37876f307d0b374aac9158fb3c03b-2.4.20.abi": "size 34385 mtime 2026-12-07T09:13:25.0688141Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

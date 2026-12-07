@@ -1,0 +1,6 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:05.414 INFO  :ReveilKotlin:compileJvm  Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+00:07.122 INFO  :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Compiler arguments changed
+00:16.977 INFO  :ReveilKotlin:compileJvm  MessagesKt                Compilation successful for 'ReveilKotlin' [jvm]

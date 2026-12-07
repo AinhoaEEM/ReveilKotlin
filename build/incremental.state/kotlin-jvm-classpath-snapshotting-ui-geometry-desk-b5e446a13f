@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\ui\\ui-geometry-desktop\\1.12.1\\ui-geometry-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\compose\\ui\\ui-geometry-desktop\\1.12.1\\ui-geometry-desktop-1.12.1.jar": "size 61135 mtime 2026-11-27T10:39:28.1422833Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\ui-geometry-desktop-1.12.1.jar-e27d59fbaf55d1923a3ef7cf89d60f4c3fb55c6f0f4901fc76d08cc43d5c1a26-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\ui-geometry-desktop-1.12.1.jar-e27d59fbaf55d1923a3ef7cf89d60f4c3fb55c6f0f4901fc76d08cc43d5c1a26-2.4.20.abi": "size 5453 mtime 2026-12-07T09:13:25.2064299Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

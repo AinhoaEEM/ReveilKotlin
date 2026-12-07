@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\github\\vinceglb\\filekit-core-jvm\\0.17.1\\filekit-core-jvm-0.17.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\github\\vinceglb\\filekit-core-jvm\\0.17.1\\filekit-core-jvm-0.17.1.jar": "size 157613 mtime 2026-12-07T09:47:29.7031959Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\filekit-core-jvm-0.17.1.jar-ca674b932bb02a12187e88f515b3a6e987373904c687d24134a0a00acf6a4e05-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\filekit-core-jvm-0.17.1.jar-ca674b932bb02a12187e88f515b3a6e987373904c687d24134a0a00acf6a4e05-2.4.20.abi": "size 22180 mtime 2026-12-07T09:47:35.2455969Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

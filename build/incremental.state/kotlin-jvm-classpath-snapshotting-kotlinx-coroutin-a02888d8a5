@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-coroutines-core-jvm\\1.9.0\\kotlinx-coroutines-core-jvm-1.9.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-coroutines-core-jvm\\1.9.0\\kotlinx-coroutines-core-jvm-1.9.0.jar": "size 1463587 mtime 2026-11-27T10:39:27.9067567Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\kotlinx-coroutines-core-jvm-1.9.0.jar-e64bab572a520454296a63d53f65182ef920d072bc65ec7f0a3a1c2df9bce9b3-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\kotlinx-coroutines-core-jvm-1.9.0.jar-e64bab572a520454296a63d53f65182ef920d072bc65ec7f0a3a1c2df9bce9b3-2.4.20.abi": "size 191017 mtime 2026-12-07T09:13:25.634744Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

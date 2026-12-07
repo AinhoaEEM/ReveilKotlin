@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\compose\\runtime\\runtime-saveable-desktop\\1.12.1\\runtime-saveable-desktop-1.12.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\compose\\runtime\\runtime-saveable-desktop\\1.12.1\\runtime-saveable-desktop-1.12.1.jar": "size 53815 mtime 2026-11-27T10:39:28.1981018Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\runtime-saveable-desktop-1.12.1.jar-5004ff60a438b1dba16d931fe6ed31605039728b2c91e582f764ebcb212265b2-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\runtime-saveable-desktop-1.12.1.jar-5004ff60a438b1dba16d931fe6ed31605039728b2c91e582f764ebcb212265b2-2.4.20.abi": "size 6856 mtime 2026-12-07T09:13:25.3937644Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

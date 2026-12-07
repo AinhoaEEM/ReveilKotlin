@@ -1,0 +1,6 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:03.006 INFO  :ReveilKotlin:compileJvmTest Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+00:12.852 INFO  :ReveilKotlin:compileJvmTest MessagesKt                Compilation successful for 'ReveilKotlin' [jvm tests]
+00:12.974 INFO  :ReveilKotlin:testJvm     Slf4jExtensionsKt         Testing module 'ReveilKotlin' for platform 'jvm'...

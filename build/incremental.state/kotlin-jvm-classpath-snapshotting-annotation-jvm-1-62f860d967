@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\annotation\\annotation-jvm\\1.9.1\\annotation-jvm-1.9.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\annotation\\annotation-jvm\\1.9.1\\annotation-jvm-1.9.1.jar": "size 60577 mtime 2026-11-27T10:39:28.1839491Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\annotation-jvm-1.9.1.jar-43df36cf68f977cd106dcefc0775a9d46025802bef154a0b68b4cf33aa208476-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\annotation-jvm-1.9.1.jar-43df36cf68f977cd106dcefc0775a9d46025802bef154a0b68b4cf33aa208476-2.4.20.abi": "size 19935 mtime 2026-12-07T09:13:25.1458143Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

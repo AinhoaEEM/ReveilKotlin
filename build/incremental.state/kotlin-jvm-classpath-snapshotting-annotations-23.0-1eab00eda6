@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\23.0.0\\annotations-23.0.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\23.0.0\\annotations-23.0.0.jar": "size 29371 mtime 2026-11-27T10:39:28.6381131Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\annotations-23.0.0.jar-9fdbb874edec21a6295d70093e02fc1dd5bffec824be8b07f5a01e69a815c0a8-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\annotations-23.0.0.jar-9fdbb874edec21a6295d70093e02fc1dd5bffec824be8b07f5a01e69a815c0a8-2.4.20.abi": "size 18016 mtime 2026-12-07T09:13:24.8779753Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

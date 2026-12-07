@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jspecify\\jspecify\\1.0.0\\jspecify-1.0.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jspecify\\jspecify\\1.0.0\\jspecify-1.0.0.jar": "size 3819 mtime 2026-11-27T10:39:27.5010495Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\jspecify-1.0.0.jar-9b38c52a92454a25fed9f6a1d3456c37e12194e4ccdb1c395732d4e0d9c54a69-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\jspecify-1.0.0.jar-9b38c52a92454a25fed9f6a1d3456c37e12194e4ccdb1c395732d4e0d9c54a69-2.4.20.abi": "size 1112 mtime 2026-12-07T09:13:25.4217502Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

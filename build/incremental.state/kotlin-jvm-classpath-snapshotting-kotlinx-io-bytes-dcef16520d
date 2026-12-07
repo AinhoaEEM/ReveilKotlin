@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-io-bytestring-jvm\\0.9.3\\kotlinx-io-bytestring-jvm-0.9.3.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-io-bytestring-jvm\\0.9.3\\kotlinx-io-bytestring-jvm-0.9.3.jar": "size 24463 mtime 2026-12-07T09:47:29.5966828Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\kotlinx-io-bytestring-jvm-0.9.3.jar-2590a20fce2e02eb1ccfaa319191b3d18d773341d7316a1f4857c6d21685edbe-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\kotlinx-io-bytestring-jvm-0.9.3.jar-2590a20fce2e02eb1ccfaa319191b3d18d773341d7316a1f4857c6d21685edbe-2.4.20.abi": "size 3544 mtime 2026-12-07T09:47:35.1334201Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

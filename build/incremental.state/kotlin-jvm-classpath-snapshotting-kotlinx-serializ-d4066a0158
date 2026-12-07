@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-serialization-core-jvm\\1.7.3\\kotlinx-serialization-core-jvm-1.7.3.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-serialization-core-jvm\\1.7.3\\kotlinx-serialization-core-jvm-1.7.3.jar": "size 390987 mtime 2026-11-27T10:39:27.5714527Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\kotlinx-serialization-core-jvm-1.7.3.jar-580d0fd5a6c8fa40e3f4897241ef85262bb825ced5d122f75a3179916ff7fa49-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\kotlinx-serialization-core-jvm-1.7.3.jar-580d0fd5a6c8fa40e3f4897241ef85262bb825ced5d122f75a3179916ff7fa49-2.4.20.abi": "size 74143 mtime 2026-12-07T09:13:25.5377478Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

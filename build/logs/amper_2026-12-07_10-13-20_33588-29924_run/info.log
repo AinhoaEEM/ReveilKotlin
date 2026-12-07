@@ -1,0 +1,7 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:06.918 INFO  :ReveilKotlin:compileJvm  Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+00:09.332 INFO  :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+00:15.144 INFO  :ReveilKotlin:compileJvm  MessagesKt                Compilation successful for 'ReveilKotlin' [jvm]
+00:15.160 INFO  :ReveilKotlin:hotRunJvm   Downloader                Downloading https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.5.1-windows-x64-b635.117.tar.gz to C:\Users\ainho\AppData\Local\JetBrains\Kotlin\download.cache\ad05fc9a02-jbrsdk-25.0.5.1-windows-x64-b635.117.tar.gz

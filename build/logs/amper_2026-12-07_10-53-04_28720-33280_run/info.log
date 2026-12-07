@@ -1,0 +1,10 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:05.657 INFO  :ReveilKotlin:compileJvm  Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+00:07.126 INFO  :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Compiler arguments changed
+00:12.274 ERROR :ReveilKotlin:compileJvm  LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\src\Sonnerie.kt:18:16: Unresolved reference 'notes' on receiver of type 'Chord'.
+00:12.278 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/Sonnerie.kt:18:16: Unresolved reference 'notes' on receiver of type 'Chord'.
+00:12.283 ERROR :ReveilKotlin:compileJvm  LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\src\Sonnerie.kt:18:30: Unresolved reference 'it'.
+00:12.283 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/Sonnerie.kt:18:30: Unresolved reference 'it'.
+00:12.346 ERROR                           MainKt                    Task ':ReveilKotlin:compileJvm' failed: Kotlin compilation failed with 2 errors (see above)

@@ -1,0 +1,14 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+13:20.801 WARN  :ReveilKotlin:resolveDependenciesJvm LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\module.yaml:8:12: Declared version `1.12.1` of dependency `org.jetbrains.compose.runtime:runtime` is overridden, the actual version is `1.13.0`.
+The reason for the dependency declaration: because Compose is enabled.
+13:21.122 INFO  :ReveilKotlin:compileJvm  Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+13:31.261 INFO  :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Compiler arguments changed
+13:40.541 ERROR :ReveilKotlin:compileJvm  LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\src\main.kt:73:30: No value passed for parameter 'nomFichier'.
+13:40.550 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/main.kt:73:30: No value passed for parameter 'nomFichier'.
+13:40.769 INFO  :ReveilKotlin:compileJvm  Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+13:41.643 INFO  :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+13:43.418 ERROR :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     C:/Users/ainho/OneDrive/Documents/ReveilKotlin/src/main.kt:73:30: No value passed for parameter 'nomFichier'.
+14:08.530 INFO  :ReveilKotlin:compileJvm  Slf4jExtensionsKt         Compiling module 'ReveilKotlin' for platform 'jvm'...
+14:08.689 INFO  :ReveilKotlin:compileJvm  KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes

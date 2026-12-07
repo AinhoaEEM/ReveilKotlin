@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\compose\\runtime\\runtime-retain-desktop\\1.13.0\\runtime-retain-desktop-1.13.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\compose\\runtime\\runtime-retain-desktop\\1.13.0\\runtime-retain-desktop-1.13.0.jar": "size 54518 mtime 2026-12-07T09:47:29.6057561Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\runtime-retain-desktop-1.13.0.jar-fecfc091a1655f0172fda6a1bc1f3a5b4118a7afb140c350d8e2457b884267a1-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\runtime-retain-desktop-1.13.0.jar-fecfc091a1655f0172fda6a1bc1f3a5b4118a7afb140c350d8e2457b884267a1-2.4.20.abi": "size 7942 mtime 2026-12-07T09:47:35.164062Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

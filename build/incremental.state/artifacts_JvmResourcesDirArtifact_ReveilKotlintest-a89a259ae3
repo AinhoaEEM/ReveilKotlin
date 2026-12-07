@@ -1,0 +1,17 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "%outputs%": "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\JvmResourcesDirArtifact\\ReveilKotlintest"
+    },
+    "inputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\MergedPreparedComposeResourcesDirArtifact\\ReveilKotlinjvmTest"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\MergedPreparedComposeResourcesDirArtifact\\ReveilKotlinjvmTest": "MISSING"
+    },
+    "outputValues": {},
+    "outputFiles": [],
+    "outputFilesState": {},
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

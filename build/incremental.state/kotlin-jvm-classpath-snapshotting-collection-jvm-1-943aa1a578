@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\collection\\collection-jvm\\1.6.0\\collection-jvm-1.6.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\collection\\collection-jvm\\1.6.0\\collection-jvm-1.6.0.jar": "size 914238 mtime 2026-12-07T09:47:29.6700215Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\collection-jvm-1.6.0.jar-2977b332308d83c1b3939011678885097267909631376c169858fc7f39302655-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\collection-jvm-1.6.0.jar-2977b332308d83c1b3939011678885097267909631376c169858fc7f39302655-2.4.20.abi": "size 42419 mtime 2026-12-07T09:47:36.0107589Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,125 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:02.322 DEBUG                           MockProjectInitializer$DebugLogger Loaded text for file C:\Users\ainho\OneDrive\Documents\ReveilKotlin\module.yaml
+00:02.594 DEBUG                           HotReloadLoop             Initial reading model
+00:02.613 DEBUG                           HotReloadLoop             Running the app
+00:02.614 DEBUG                           HotReloadLoop             Started server
+00:02.827 DEBUG :ReveilKotlin:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies ReveilKotlin -- main -- org.jetbrains.compose.components:components-resources:1.12.1 org.jetbrains.compose.desktop:desktop-jvm-windows-x64:1.12.1 org.jetbrains.compose.runtime:runtime:1.12.1 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 ru.titovtima:MusicTheory:1.1.2 -- resolvePlatform=jvm nativeTarget=null wasmTarget=null
+00:02.838 DEBUG provideJdk25-auto-distributions-any JdkProvider               JAVA_HOME is not set (or empty). The Kotlin Toolchain will provision a JDK instead.
+00:02.869 DEBUG generated\ReveilKotlin\main\src\compose\resources\commonResClass IncrementalCache          [inc] 'generated\ReveilKotlin\main\src\compose\resources\commonResClass' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_main_src_compose_resources_-88d28a1e00'
+00:02.869 DEBUG generated\ReveilKotlin\main\preparedComposeResources IncrementalCache          [inc] 'generated\ReveilKotlin\main\preparedComposeResources' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_main_preparedComposeResourc-499ba8bf4d'
+00:02.875 DEBUG provideKotlinToolchains2.4.20 IncrementalCache          [inc] 'resolve-org.jetbrains.kotlin-kotlin-build-tools-impl-2.4.20' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\resolve-org.jetbrains.kotlin-kotlin-build-tools-im-c158279dfa'
+00:02.888 DEBUG :ReveilKotlin:downloadCompilerPluginsMain IncrementalCache          [inc] 'resolve-org.jetbrains.kotlin-kotlin-compose-compiler-plugin-embeddable-2.4.20' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\resolve-org.jetbrains.kotlin-kotlin-compose-compil-f4292e0c54'
+00:02.898 DEBUG artifacts\MergedPreparedComposeResourcesDirArtifact\ReveilKotlinjvm IncrementalCache          [inc] 'artifacts\MergedPreparedComposeResourcesDirArtifact\ReveilKotlinjvm' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\artifacts_MergedPreparedComposeResourcesDirArtifac-2bde34499b'
+00:02.901 DEBUG generated\ReveilKotlin\main\src\compose\resources\accessors IncrementalCache          [inc] 'generated\ReveilKotlin\main\src\compose\resources\accessors' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_main_src_compose_resources_-06ff7ad190'
+00:02.902 DEBUG artifacts\JvmResourcesDirArtifact\ReveilKotlinmain IncrementalCache          [inc] 'artifacts\JvmResourcesDirArtifact\ReveilKotlinmain' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\artifacts_JvmResourcesDirArtifact_ReveilKotlinmain-ea8bc06707'
+00:02.903 DEBUG generated\ReveilKotlin\main\src\compose\resources\collectors IncrementalCache          [inc] 'generated\ReveilKotlin\main\src\compose\resources\collectors' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\generated_ReveilKotlin_main_src_compose_resources_-4876d12517'
+00:02.906 DEBUG :ReveilKotlin:resolveDependenciesJvm IncrementalCache          [inc] building 'ReveilKotlin:jvm:main'
+00:02.938 DEBUG provideJdk25-auto-distributions-any IncrementalCache          [inc] 'jdk-provisioning_{"majorVersion":25}' is up-to-date according to state file at 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin\build\incremental.state\jdk-provisioning___majorVersion__25_-a1d432fb5a'
+00:03.007 DEBUG :ReveilKotlin:resolveDependenciesJvm IncrementalCache          [inc] building 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin,leaf platforms,false,ResolutionConfigPlain(scope=COMPILE, platforms=[JVM], repositoryUrls=[https://repo1.maven.org/maven2]),false,true,NETWORK'
+00:04.000 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha512
+00:04.000 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom
+00:04.222 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha512
+00:04.256 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom
+00:04.298 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha512
+00:04.304 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha512
+00:04.330 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha256
+00:04.362 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha256
+00:04.363 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha1
+00:04.396 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.md5
+00:04.444 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha1
+00:04.531 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.md5
+00:04.572 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom
+00:04.579 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module
+00:04.623 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha512
+00:04.628 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module
+00:04.662 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha512
+00:04.687 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha256
+00:04.697 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha256
+00:04.711 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha512
+00:04.739 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha1
+00:04.769 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha1
+00:04.776 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.md5
+00:04.798 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha256
+00:04.855 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.md5
+00:04.887 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha1
+00:04.894 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha512
+00:04.925 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha256
+00:04.959 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.sha1
+00:04.969 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.md5
+00:04.994 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.pom.md5
+00:05.039 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha512
+00:05.043 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module
+00:05.124 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha512
+00:05.206 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha256
+00:05.209 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module
+00:05.243 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha512
+00:05.283 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha256
+00:05.317 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha1
+00:05.351 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.md5
+00:05.357 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha512
+00:05.399 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha256
+00:05.443 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.sha1
+00:05.537 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/ru/titovtima/MusicTheory-jvm/1.1.2/MusicTheory-jvm-1.1.2.module.md5
+00:05.847 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar
+00:05.894 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha512
+00:05.895 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar
+00:05.928 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha512
+00:05.935 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha512
+00:05.960 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha256
+00:05.978 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha256
+00:05.992 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha1
+00:06.016 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha1
+00:06.024 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.md5
+00:06.060 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.md5
+00:06.100 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar
+00:06.146 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha512
+00:06.148 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar
+00:06.183 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha512
+00:06.194 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha512
+00:06.215 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha256
+00:06.237 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha256
+00:06.246 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha1
+00:06.277 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.sha1
+00:06.282 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://repo1.maven.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.md5
+00:06.346 DEBUG :ReveilKotlin:resolveDependenciesJvm DependencyFileImpl        Not found URL: https://maven.google.com/org/jetbrains/compose/desktop/desktop-jvm-windows-x64/1.12.1/desktop-jvm-windows-x64-1.12.1.jar.md5
+00:06.819 DEBUG :ReveilKotlin:resolveDependenciesJvm IncrementalCache          [inc] 'C:\Users\ainho\OneDrive\Documents\ReveilKotlin,leaf platforms,false,ResolutionConfigPlain(scope=COMPILE, platforms=[JVM], repositoryUrls=[https://repo1.maven.org/maven2]),false,true,NETWORK' changes: 
+00:06.917 ERROR :ReveilKotlin:resolveDependenciesJvm LoggingProblemReporter    C:\Users\ainho\OneDrive\Documents\ReveilKotlin\module.yaml:5:5: Unable to resolve dependency ru.titovtima:MusicTheory-jvm:1.1.2
+  Unable to download checksums of file MusicTheory-jvm-1.1.2.pom
+  Unable to download checksums of file MusicTheory-jvm-1.1.2.module
+Repositories used for resolution:
+  - https://repo1.maven.org/maven2
+  - https://maven.google.com
+00:06.929 ERROR :ReveilKotlin:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies of module 'ReveilKotlin' failed
+fragments: main
+repositories:
+  https://repo1.maven.org/maven2
+  https://maven.google.com
+direct dependencies:
+  
+all dependencies:
+  org.jetbrains.compose.components:components-resources:1.12.1
+  org.jetbrains.compose.desktop:desktop-jvm-windows-x64:1.12.1
+  org.jetbrains.compose.runtime:runtime:1.12.1
+  org.jetbrains.kotlin:kotlin-stdlib:2.4.20
+  ru.titovtima:MusicTheory:1.1.2
+platform: JVM: org.jetbrains.amper.cli.UserReadableError: Unable to resolve dependencies for module ReveilKotlin, see the errors above.
+	at org.jetbrains.amper.cli.UserReadableErrorKt.userReadableError(UserReadableError.kt:40)
+	at org.jetbrains.amper.cli.UserReadableErrorKt.userReadableError$default(UserReadableError.kt:35)
+	at org.jetbrains.amper.CliReportingMavenResolver.handleProblems(CliReportingMavenResolver.kt:26)
+	at org.jetbrains.amper.frontend.dr.resolver.MavenResolver.resolveAndReport(MavenResolver.kt:112)
+	at org.jetbrains.amper.frontend.dr.resolver.MavenResolver.access$resolveAndReport(MavenResolver.kt:36)
+	at org.jetbrains.amper.frontend.dr.resolver.MavenResolver$resolveAndReport$1.invokeSuspend(MavenResolver.kt)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.UndispatchedCoroutine.afterResume(CoroutineContext.kt:278)
+	at kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:101)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:47)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+00:06.972 ERROR                           MainKt                    Task ':ReveilKotlin:resolveDependenciesJvm' failed: Unable to resolve dependencies for module ReveilKotlin, see the errors above.

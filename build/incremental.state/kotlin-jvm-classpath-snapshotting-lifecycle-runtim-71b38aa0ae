@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\lifecycle\\lifecycle-runtime-desktop\\2.11.0\\lifecycle-runtime-desktop-2.11.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\ainho\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\androidx\\lifecycle\\lifecycle-runtime-desktop\\2.11.0\\lifecycle-runtime-desktop-2.11.0.jar": "size 52884 mtime 2026-11-27T10:39:27.628205Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\lifecycle-runtime-desktop-2.11.0.jar-c6570cda3fd24bfe246733c5607da8b57a108aff40f3c45ed1d61376e641fdf5-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\ic-cache\\classpath-snapshots\\lifecycle-runtime-desktop-2.11.0.jar-c6570cda3fd24bfe246733c5607da8b57a108aff40f3c45ed1d61376e641fdf5-2.4.20.abi": "size 5561 mtime 2026-12-07T09:13:25.3977503Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
