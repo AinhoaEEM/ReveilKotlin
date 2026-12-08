@@ -34,6 +34,29 @@ class AlarmeJeuTest {
     private val suivante = Alarme("07:01", "Lun", true, "bip")
 
     @Test
+    fun declenchementUniquementLesJoursSelectionnes() {
+        fun verifierChaqueJour(jours: Set<String>) {
+            val alarme = premiere.copy(jours = formaterJours(jours))
+            for ((index, jour) in joursSemaine.withIndex()) {
+                val date = LocalDateTime.of(2026, 12, 7, 7, 0).plusDays(index.toLong())
+                val reveil = EtatReveil(
+                    horloge = { date },
+                    demarrerSon = {},
+                    arreterSon = {},
+                    creerPartie = { _, _ -> PartieMotsCaches(grillesMotsCaches.first()) }
+                )
+                reveil.verifierAlarmes(listOf(alarme)) {}
+                assertEquals(jour in jours, reveil.alarmeActive, "Déclenchement pour $jour avec ${alarme.jours}")
+            }
+        }
+
+        val selection = setOf("Lun", "Mer", "Dim")
+        verifierChaqueJour(selection)
+        verifierChaqueJour(selection - "Mer")
+        verifierChaqueJour(emptySet())
+    }
+
+    @Test
     fun reglagesParDefautEtConservationLorsDesModifications() {
         val defaut = Alarme("08:00", "Lun", true)
         assertEquals(NiveauDifficulte.NORMAL, defaut.niveau)
