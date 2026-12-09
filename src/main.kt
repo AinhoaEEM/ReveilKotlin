@@ -17,7 +17,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Window
 import androidx.compose.ui.window.application
 import androidx.compose.ui.window.rememberWindowState
-import kotlinx.coroutines.delay      // attendre sans bloquer l'interface
+import kotlinx.coroutines.delay
 import java.nio.file.Files
 import java.nio.file.Path
 import java.time.LocalDate
@@ -29,7 +29,7 @@ import java.util.Properties
 // ===================== MODÈLE DE DONNÉES =====================
 
 // Une alarme = une heure, des jours, un état, une sonnerie, un niveau et un thème
-// "data class" : Kotlin génère automatiquement equals, toString et copy()
+
 data class Alarme(
     val heure: String,
     val jours: String,
@@ -42,10 +42,9 @@ data class Alarme(
 val joursSemaine = listOf("Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim")
 
 // Transforme "Lun, Mar" en ensemble {"Lun", "Mar"}
-fun lireJours(texte: String): Set<String> =
-    texte.split(',').map { it.trim() }.filter { it in joursSemaine }.toSet()
+fun lireJours(texte: String): Set<String> = texte.split(',').map { it.trim() }.filter { it in joursSemaine }.toSet()
 
-// Remet les jours dans l'ordre de la semaine, séparés par des virgules
+
 fun formaterJours(jours: Set<String>): String =
     joursSemaine.filter { it in jours }.joinToString(", ")
 
@@ -320,7 +319,7 @@ fun CarteAlarme(
     onSupprimer: () -> Unit
 ) {
     Card(shape = RoundedCornerShape(20.dp), backgroundColor = Color.White) {
-        // Row : place les éléments horizontalement
+
         Row(
             modifier = Modifier.fillMaxWidth().padding(12.dp),
             verticalAlignment = Alignment.CenterVertically
@@ -328,11 +327,10 @@ fun CarteAlarme(
             Text("⏰", fontSize = 26.sp)
             Spacer(Modifier.width(8.dp))
 
-            // weight(1f) : cette colonne prend la place restante, les boutons restent à droite
+
             Column(modifier = Modifier.weight(1f)) {
                 Text(alarme.heure, fontSize = 28.sp, fontWeight = FontWeight.Bold)
                 Text(
-                    // ifEmpty : texte de remplacement si la sonnerie est vide
                     "${alarme.jours} • ${alarme.sonnerie.ifEmpty { "Sonnerie par défaut" }}",
                     fontSize = 12.sp,
                     color = Color.Gray
@@ -342,22 +340,20 @@ fun CarteAlarme(
 
             IconButton(onClick = onModifier) { Text("✏️", fontSize = 20.sp) }
             IconButton(onClick = onSupprimer) { Text("🗑️", fontSize = 20.sp) }
-
-            // Interrupteur activé/désactivé
             Switch(checked = alarme.active, onCheckedChange = onChangement)
         }
     }
 }
 
-// Fenêtre pour créer ou modifier une alarme
+
 
 // ===================== POINT D'ENTRÉE =====================
 
 // main : première fonction exécutée. "application { }" démarre Compose Desktop.
 fun main() = application {
-    val etat = remember { EtatReveil() }    // créé une seule fois pour toute la durée de l'appli
+    val etat = remember { EtatReveil() }
     Window(
-        // Clic sur la croix : on refuse de fermer si une alarme sonne
+
         onCloseRequest = { if (etat.fermetureAutorisee) exitApplication() },
         title = "Réveille TOI !",
         state = rememberWindowState(size = DpSize(500.dp, 760.dp))
