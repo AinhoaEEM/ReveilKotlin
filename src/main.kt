@@ -358,6 +358,21 @@ fun main() = application {
         title = "Réveille TOI !",
         state = rememberWindowState(size = DpSize(500.dp, 760.dp))
     ) {
+        LaunchedEffect(etat.alarmeActive) {
+            if (etat.alarmeActive) {
+                val positionInitiale = window.location
+                try {
+                    repeat(30) {
+                        window.setLocation(positionInitiale.x - 4, positionInitiale.y)
+                        delay(50)
+                        window.setLocation(positionInitiale.x + 4, positionInitiale.y)
+                        delay(50)
+                    }
+                } finally {
+                    window.location = positionInitiale
+                }
+            }
+        }
         App(etat)
     }
 }
