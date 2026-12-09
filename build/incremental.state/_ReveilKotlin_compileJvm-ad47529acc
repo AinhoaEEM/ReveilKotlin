@@ -110,7 +110,7 @@
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\src\\DialogueMotsCaches.kt": "size 5820 mtime 2026-12-08T13:16:03.951Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\src\\JeuMotsCaches.kt": "size 6901 mtime 2026-12-08T12:55:02.218Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\src\\Sonnerie.kt": "size 6012 mtime 2026-12-08T12:54:44.657Z",
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\src\\main.kt": "size 15620 mtime 2026-12-08T13:23:11.876Z"
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\src\\main.kt": "size 14972 mtime 2026-12-09T13:26:35.428Z"
     },
     "outputValues": {
         "jvmCompilerBuildProblems": "[]"
@@ -119,21 +119,21 @@
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output"
     ],
     "outputFilesState": {
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\Alarme.class": "size 5142 mtime 2026-12-08T13:23:23.3123908Z",
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\Alarme.class": "size 5142 mtime 2026-12-09T13:39:36.4350526Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\CaseGrille.class": "size 2493 mtime 2026-12-08T13:18:36.6798825Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\ComposableSingletons$DialogueAlarmeKt.class": "size 8846 mtime 2026-12-08T13:18:36.6718818Z",
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\ComposableSingletons$MainKt.class": "size 11961 mtime 2026-12-08T13:23:23.3153929Z",
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\ComposableSingletons$MainKt.class": "size 11961 mtime 2026-12-09T13:39:36.438053Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\DialogueAlarmeKt.class": "size 78195 mtime 2026-12-08T13:18:36.6738924Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\DialogueMotsCachesKt.class": "size 36988 mtime 2026-12-08T13:18:36.6768819Z",
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\EtatReveil.class": "size 7067 mtime 2026-12-08T13:23:23.3143907Z",
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\EtatReveil.class": "size 7067 mtime 2026-12-09T13:39:36.4370547Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\GrilleMotsCaches.class": "size 3482 mtime 2026-12-08T13:18:36.6808816Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\JeuMotsCachesKt.class": "size 8653 mtime 2026-12-08T13:18:36.6828819Z",
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\META-INF\\ReveilKotlin.kotlin_module": "size 105 mtime 2026-12-08T13:23:23.3184067Z",
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\MainKt$App$1$1.class": "size 4203 mtime 2026-12-08T13:23:23.31739Z",
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\MainKt$App$2$1.class": "size 4397 mtime 2026-12-08T13:23:23.31739Z",
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\MainKt.class": "size 57242 mtime 2026-12-08T13:23:23.316391Z",
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\META-INF\\ReveilKotlin.kotlin_module": "size 105 mtime 2026-12-09T13:39:36.4420523Z",
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\MainKt$App$1$1.class": "size 4203 mtime 2026-12-09T13:39:36.440047Z",
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\MainKt$App$2$1.class": "size 4397 mtime 2026-12-09T13:39:36.4410552Z",
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\MainKt.class": "size 57238 mtime 2026-12-09T13:39:36.4390517Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\NiveauDifficulte.class": "size 2478 mtime 2026-12-08T13:18:36.6778842Z",
-        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\OccurrenceAlarme.class": "size 3059 mtime 2026-12-08T13:23:23.3133912Z",
+        "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\OccurrenceAlarme.class": "size 3059 mtime 2026-12-09T13:39:36.4360526Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\PartieMotsCaches.class": "size 8152 mtime 2026-12-08T13:18:36.6818823Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\Sonnerie.class": "size 6039 mtime 2026-12-08T13:18:36.684882Z",
         "C:\\Users\\ainho\\OneDrive\\Documents\\ReveilKotlin\\build\\artifacts\\CompiledJvmArtifact\\ReveilKotlinjvm\\kotlin-output\\SonnerieKt.class": "size 5209 mtime 2026-12-08T13:18:36.6858833Z",
