@@ -15,10 +15,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-// ===================== PETITS COMPOSANTS RÉUTILISABLES =====================
 
-// Une "pastille" cliquable : jaune si elle est sélectionnée, grise sinon
-// Sert pour les jours et pour la difficulté
 @Composable
 fun Pastille(texte: String, selectionnee: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Box(
@@ -26,7 +23,7 @@ fun Pastille(texte: String, selectionnee: Boolean, modifier: Modifier = Modifier
             .background(if (selectionnee) Jaune else Color(0xFFF0EFF8), RoundedCornerShape(16.dp))
             .clickable(onClick = onClick)
             .padding(vertical = 8.dp),
-        contentAlignment = Alignment.Center      // texte centré dans la pastille
+        contentAlignment = Alignment.Center
     ) {
         Text(texte, fontSize = 12.sp, fontWeight = if (selectionnee) FontWeight.Bold else FontWeight.Normal)
     }
@@ -138,7 +135,6 @@ fun DialogueAlarme(
                     TextButton(onClick = { jours = joursSemaine.take(5).toSet() }) { Text("Semaine") }   // Lun à Ven
                     TextButton(onClick = { jours = setOf("Sam", "Dim") }) { Text("Week-end") }
                 }
-                // Une pastille par jour ; weight(1f) = elles se partagent la largeur à parts égales
                 Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                     for (jour in joursSemaine) {
                         Pastille(
@@ -146,7 +142,6 @@ fun DialogueAlarme(
                             selectionnee = jour in jours,
                             modifier = Modifier.weight(1f)
                         ) {
-                            // "+" ajoute le jour à l'ensemble, "-" le retire
                             jours = if (jour in jours) jours - jour else jours + jour
                         }
                     }
@@ -156,7 +151,7 @@ fun DialogueAlarme(
                 }
                 Spacer(Modifier.height(16.dp))
 
-                // ----- Sonnerie -----
+
                 Text("Sonnerie", fontWeight = FontWeight.Bold)
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     ListeDeroulante(
@@ -164,12 +159,12 @@ fun DialogueAlarme(
                         choix = sonneries,
                         onChoix = {
                             sonnerie = it
-                            if (ecoute) demarrerApercu(it)   // change le son en direct pendant l'écoute
+                            if (ecoute) demarrerApercu(it)
                         },
                         modifier = Modifier.weight(1f)
                     )
                     Spacer(Modifier.width(8.dp))
-                    // Bouton écouter / arrêter l'aperçu
+
                     OutlinedButton(onClick = {
                         if (ecoute) {
                             arreterApercu()
@@ -184,7 +179,7 @@ fun DialogueAlarme(
                 }
                 Spacer(Modifier.height(16.dp))
 
-                // ----- Difficulté -----
+
                 Text("Difficulté", fontWeight = FontWeight.Bold)
                 Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                     for (choix in NiveauDifficulte.entries) {
@@ -215,11 +210,10 @@ fun DialogueAlarme(
         },
         confirmButton = {
             TextButton(
-                enabled = formulaireValide,    // grisé tant que le formulaire est incorrect
+                enabled = formulaireValide,
                 onClick = {
                     arreterApercu()
                     ecoute = false
-                    // padStart : "7" devient "07" pour avoir toujours le format HH:mm
                     val heure = "${heureTexte.padStart(2, '0')}:${minuteTexte.padStart(2, '0')}"
                     onValider(
                         alarmeDeDepart.copy(

@@ -1,4 +1,3 @@
-// ===================== IMPORTS =====================
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -26,7 +25,7 @@ import java.time.format.DateTimeFormatter
 import java.time.temporal.ChronoUnit
 import java.util.Properties
 
-// ===================== MODÈLE DE DONNÉES =====================
+
 
 // Une alarme = une heure, des jours, un état, une sonnerie, un niveau et un thème
 
@@ -41,28 +40,23 @@ data class Alarme(
 
 val joursSemaine = listOf("Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim")
 
-// Transforme "Lun, Mar" en ensemble {"Lun", "Mar"}
+
 fun lireJours(texte: String): Set<String> = texte.split(',').map { it.trim() }.filter { it in joursSemaine }.toSet()
 
 
 fun formaterJours(jours: Set<String>): String =
     joursSemaine.filter { it in jours }.joinToString(", ")
 
-// Jour d'aujourd'hui, écrit comme dans les alarmes
-// dayOfWeek.ordinal vaut 0 pour lundi, 1 pour mardi... : c'est l'index dans joursSemaine
+
 fun jourAujourdhui(date: LocalDate = LocalDate.now()): String =
     joursSemaine[date.dayOfWeek.ordinal]
 
-// ===================== SAUVEGARDE / CHARGEMENT (fichier .properties) =====================
 
-// Lit les alarmes depuis le fichier (liste vide si le fichier n'existe pas encore)
 fun chargerAlarmes(chemin: Path): List<Alarme> {
     if (Files.notExists(chemin)) return emptyList()
     val p = Properties()
-    // .use { } ferme automatiquement le fichier à la fin
     Files.newInputStream(chemin).use { p.load(it) }
     val nombre = p.getProperty("nombre").toInt()
-    // List(n) { i -> ... } : construit une liste de n éléments
     return List(nombre) { i ->
         val prefixe = "alarme.$i."
         Alarme(
@@ -70,7 +64,6 @@ fun chargerAlarmes(chemin: Path): List<Alarme> {
             jours = p.getProperty(prefixe + "jours"),
             active = p.getProperty(prefixe + "active") == "true",
             sonnerie = p.getProperty(prefixe + "sonnerie"),
-            // valueOf : retrouve la valeur d'enum à partir de son nom texte
             niveau = NiveauDifficulte.valueOf(p.getProperty(prefixe + "niveau")),
             theme = ThemeMotsCaches.valueOf(p.getProperty(prefixe + "theme"))
         )
@@ -81,42 +74,36 @@ fun chargerAlarmes(chemin: Path): List<Alarme> {
 fun sauvegarderAlarmes(chemin: Path, alarmes: List<Alarme>) {
     val p = Properties()
     p.setProperty("nombre", alarmes.size.toString())
-    // forEachIndexed : parcourt la liste avec l'index (i) et l'élément (a)
     alarmes.forEachIndexed { i, a ->
         val prefixe = "alarme.$i."
         p.setProperty(prefixe + "heure", a.heure)
         p.setProperty(prefixe + "jours", a.jours)
         p.setProperty(prefixe + "active", a.active.toString())
         p.setProperty(prefixe + "sonnerie", a.sonnerie)
-        p.setProperty(prefixe + "niveau", a.niveau.name)   // .name = nom de l'enum en texte
+        p.setProperty(prefixe + "niveau", a.niveau.name)
         p.setProperty(prefixe + "theme", a.theme.name)
     }
-    Files.createDirectories(chemin.parent)    // crée le dossier s'il n'existe pas
+    Files.createDirectories(chemin.parent)
     Files.newOutputStream(chemin).use { p.store(it, "Alarmes") }
 }
 
-// Couleurs de l'appli (format ARGB : FF = opaque, puis rouge, vert, bleu)
 val Fond = Color(0xFF3D3B96)
 val Jaune = Color(0xFFFFC233)
 
-// ===================== LOGIQUE DU RÉVEIL (sans interface) =====================
 
 // Une alarme qui sonne actuellement, avec sa partie de mots cachés
 data class OccurrenceAlarme(val alarme: Alarme, val partie: PartieMotsCaches)
 
-// Cette classe décide QUAND une alarme sonne et ce qui se passe ensuite
-// (une seule alarme à la fois)
+
 class EtatReveil {
-    // mutableStateOf : état Compose. Quand "occurrence" change, l'interface se redessine toute seule.
-    // "private set" : seule cette classe peut la modifier ; l'extérieur peut seulement la lire.
+
     var occurrence by mutableStateOf<OccurrenceAlarme?>(null)
         private set
 
     // Propriétés calculées : recalculées à chaque lecture
     val alarmeActive: Boolean get() = occurrence != null
-    val fermetureAutorisee: Boolean get() = !alarmeActive   // pas de fermeture pendant une alarme
+    val fermetureAutorisee: Boolean get() = !alarmeActive
 
-    // Sert à ne déclencher qu'une fois par minute (on vérifie toutes les secondes)
     private var derniereMinute: LocalDateTime? = null
 
     // Aperçu de sonnerie (bouton "Écouter"), ignoré si une vraie alarme sonne
@@ -132,29 +119,26 @@ class EtatReveil {
 
     // Appelée toutes les secondes : regarde si une alarme doit sonner maintenant
     fun verifierAlarmes(alarmes: List<Alarme>, fermerEdition: () -> Unit) {
-        // On ignore les secondes : on compare à la minute près
         val minute = LocalDateTime.now().truncatedTo(ChronoUnit.MINUTES)
-        if (minute == derniereMinute) return      // minute déjà traitée
+        if (minute == derniereMinute) return
         derniereMinute = minute
 
         val heure = minute.format(DateTimeFormatter.ofPattern("HH:mm"))
         val jour = jourAujourdhui(minute.toLocalDate())
-        // Première alarme active, à la bonne heure, et prévue aujourd'hui
-        // "?: return" = si aucune alarme trouvée (null), on quitte la fonction
+
         val alarme = alarmes.firstOrNull {
             it.active && it.heure == heure && jour in lireJours(it.jours)
         } ?: return
 
-        if (alarmeActive) return        // une alarme sonne déjà : on ignore celle-ci
+        if (alarmeActive) return
 
-        fermerEdition()                 // ferme la fenêtre d'édition (callback fourni par l'interface)
-        Sonnerie.arreter()              // coupe un éventuel aperçu
+        fermerEdition()
+        Sonnerie.arreter()
         occurrence = OccurrenceAlarme(alarme, nouvellePartieMotsCaches(alarme.niveau, alarme.theme))
         Sonnerie.demarrer(alarme.sonnerie)
     }
 
-    // Met à jour la partie en cours (mots trouvés)
-    // "?." : n'exécute copy() que si occurrence n'est pas null
+
     fun modifierPartie(partie: PartieMotsCaches) {
         occurrence = occurrence?.copy(partie = partie)
     }
@@ -170,17 +154,12 @@ class EtatReveil {
 
 // ===================== INTERFACE (Compose) =====================
 
-// @Composable : fonction qui décrit une partie de l'interface.
-// Compose la rappelle automatiquement quand un état qu'elle lit change.
+
 @Composable
 fun App(etat: EtatReveil, chemin: Path = Path.of(System.getProperty("user.home"), ".reveilkotlin", "alarmes.properties")) {
-    // mutableStateListOf : liste observable ; l'interface se met à jour quand on ajoute/supprime
-    // remember : garde la valeur entre deux redessins
     val alarmes = remember { mutableStateListOf<Alarme>() }
-    // "by" : permet d'utiliser la variable comme une valeur normale (sans .value)
     var erreur by remember { mutableStateOf<String?>(null) }
 
-    // READ : charge les alarmes une seule fois, au démarrage (Unit = "ne relance jamais")
     LaunchedEffect(Unit) {
         try {
             alarmes.addAll(chargerAlarmes(chemin))
@@ -203,14 +182,10 @@ fun App(etat: EtatReveil, chemin: Path = Path.of(System.getProperty("user.home")
         }
     }
 
-    // Quelle alarme est en cours d'édition ?
-    //  - null = aucune fenêtre ouverte
-    //  - -1   = on crée une nouvelle alarme
-    //  - 0, 1, 2... = on modifie l'alarme à cette position
+
     var indexEdition by remember { mutableStateOf<Int?>(null) }
 
-    // Vérifie l'heure toutes les secondes
-    // LaunchedEffect : lance une coroutine liée à l'écran
+
     LaunchedEffect(etat) {
         while (true) {
             etat.verifierAlarmes(alarmes) { indexEdition = null }   // ferme l'édition si une alarme sonne
@@ -218,10 +193,8 @@ fun App(etat: EtatReveil, chemin: Path = Path.of(System.getProperty("user.home")
         }
     }
 
-    // MaterialTheme : applique le thème Material à tous les composants
     MaterialTheme {
-        // Column : empile les éléments verticalement
-        // Modifier : chaîne d'options (taille, fond, marges...)
+
         Column(
             modifier = Modifier
                 .width(700.dp)
@@ -233,10 +206,8 @@ fun App(etat: EtatReveil, chemin: Path = Path.of(System.getProperty("user.home")
             Text("Mes alarmes", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(12.dp))     // espace vide
 
-            // "?.let { }" : n'exécute le bloc que si erreur n'est pas null
             erreur?.let { Text(it, color = Color.White) }
 
-            // Liste défilante des alarmes
             Column(
 
                 modifier = Modifier
@@ -246,7 +217,6 @@ fun App(etat: EtatReveil, chemin: Path = Path.of(System.getProperty("user.home")
                 for (i in alarmes.indices) {
                     CarteAlarme(
                         alarme = alarmes[i],
-                        // Callbacks : la carte les appelle quand l'utilisateur agit
                         onChangement = { nouvelEtat ->
                             val nouvelles = alarmes.toMutableList()
                             nouvelles[i] = nouvelles[i].copy(active = nouvelEtat)   // copie avec "active" modifié
@@ -276,8 +246,6 @@ fun App(etat: EtatReveil, chemin: Path = Path.of(System.getProperty("user.home")
             }
         }
 
-        // Fenêtre de saisie (affichée seulement si indexEdition n'est pas null)
-        // En Compose, on "affiche" un composant simplement en l'appelant dans un if
         val i = indexEdition
         if (i != null && !etat.alarmeActive) {
             val alarmeDeDepart = if (i == -1) Alarme("08:00", "Lun", true) else alarmes[i]
@@ -309,8 +277,7 @@ fun App(etat: EtatReveil, chemin: Path = Path.of(System.getProperty("user.home")
     }
 }
 
-// Une carte blanche pour UNE alarme
-// Ce composant ne garde aucun état : il reçoit les données et renvoie les actions via des callbacks
+
 @Composable
 fun CarteAlarme(
     alarme: Alarme,
@@ -347,9 +314,7 @@ fun CarteAlarme(
 
 
 
-// ===================== POINT D'ENTRÉE =====================
 
-// main : première fonction exécutée. "application { }" démarre Compose Desktop.
 fun main() = application {
     val etat = remember { EtatReveil() }
     Window(

@@ -19,11 +19,7 @@ import androidx.compose.ui.window.DialogProperties
 
 // Fenêtre affichée quand une alarme sonne : il faut trouver tous les mots pour l'arrêter.
 @Composable
-fun DialogueMotsCaches(
-    heure: String,
-    partie: PartieMotsCaches,
-    onPartieChange: (PartieMotsCaches) -> Unit,
-    onVictoire: () -> Unit
+fun DialogueMotsCaches(heure: String, partie: PartieMotsCaches, onPartieChange: (PartieMotsCaches) -> Unit, onVictoire: () -> Unit
 ) {
     var premiereCase by remember { mutableStateOf<CaseGrille?>(null) }
     var message by remember { mutableStateOf("") }
@@ -34,8 +30,7 @@ fun DialogueMotsCaches(
         properties = DialogProperties(dismissOnBackPress = false, dismissOnClickOutside = false)
     ) {
         Surface(shape = RoundedCornerShape(25.dp), color = Color.White) {
-            // Plus de largeur fixe : la fenêtre prend la place disponible
-            // (un width(700.dp) est de toute façon limité par la taille de la fenêtre de l'appli)
+
             Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(16.dp)) {
                 Text("⏰ Réveille-toi !", style = MaterialTheme.typography.h6, fontWeight = FontWeight.Bold)
                 Text("Il est $heure. Trouve tous les mots pour arrêter la sonnerie.")
@@ -43,11 +38,10 @@ fun DialogueMotsCaches(
                 Text("Clique sur la première puis la dernière lettre de chaque mot.", fontSize = 13.sp)
                 Spacer(Modifier.height(12.dp))
 
-                // BoxWithConstraints : donne la place disponible (maxWidth) pour calculer la taille des cases
+
                 BoxWithConstraints(Modifier.fillMaxWidth()) {
                     val nombreCases = partie.grille.lignes.size
-                    // Largeur disponible divisée par le nombre de colonnes, 42 dp maximum
-                    // => la grille tient toujours en largeur, quelle que soit sa taille (6x6 à 12x12)
+
                     val tailleCase = minOf(maxWidth / nombreCases, 42.dp)
 
                     Column(Modifier.align(Alignment.Center)) {
